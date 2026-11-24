@@ -1,7 +1,7 @@
 {
   "format": "maaike-dashboard-backup",
   "version": 1,
-  "exported_at": "2026-11-24T11:01:53.019571+00:00",
+  "exported_at": "2026-11-24T11:01:57.124607+00:00",
   "secrets_excluded": true,
   "secret_tables_omitted": [
     "client_meta_secrets"
@@ -22,9 +22,9 @@
     "hooks_editorial": 93,
     "import_links": 182,
     "assessments": 0,
-    "reports": 46,
-    "report_sources": 46,
-    "activity_events": 320,
+    "reports": 47,
+    "report_sources": 48,
+    "activity_events": 322,
     "logs_rows": 352,
     "prompt_settings": 0,
     "figma_files": 1,
@@ -16892,6 +16892,36 @@
       "created_at": "2026-11-24T10:11:58.869536+00:00",
       "updated_at": "2026-11-24T11:11:58.880526+01:00",
       "origin": "monthly_auto_1st"
+    },
+    {
+      "id": 47,
+      "client_id": 1,
+      "report_type": "trend",
+      "period_year": 2030,
+      "period_month": 1,
+      "planning_year": null,
+      "planning_month": null,
+      "title": "Algemeen trendrapport – januari 2030",
+      "status": "mock_completed",
+      "version": 1,
+      "supersedes_id": null,
+      "prompt_version": "maaike-rapporten-v2.2",
+      "provider": "Google Gemini Developer API",
+      "model": "gemini-3.5-flash-lite",
+      "prepared_at": "2026-11-24T11:01:56.769046+00:00",
+      "executed_at": "2026-11-24T12:01:56.926592+01:00",
+      "input_snapshot_json": "{\"report_type\": \"trend\", \"scope\": \"algemeen_per_kanaal\", \"shared_general_trend\": true, \"research_mode\": \"manual\", \"max_budget_usd\": null, \"period\": {\"year\": 2030, \"month\": 1, \"month_label_nl\": \"januari 2030\", \"scope\": \"algemeen_per_kanaal\", \"scope_label_nl\": \"Zelfstandig rapport over trends per socialmediakanaal\", \"channels\": [{\"key\": \"instagram\", \"label\": \"Instagram\"}, {\"key\": \"facebook\", \"label\": \"Facebook\"}, {\"key\": \"linkedin\", \"label\": \"LinkedIn\"}, {\"key\": \"tiktok\", \"label\": \"TikTok\"}, {\"key\": \"overig\", \"label\": \"YouTube & overige kanalen\"}], \"title_nl\": \"Algemeen trendrapport – januari 2030\"}, \"channels\": [{\"key\": \"instagram\", \"label\": \"Instagram\"}, {\"key\": \"facebook\", \"label\": \"Facebook\"}, {\"key\": \"linkedin\", \"label\": \"LinkedIn\"}, {\"key\": \"tiktok\", \"label\": \"TikTok\"}, {\"key\": \"overig\", \"label\": \"YouTube & overige kanalen\"}], \"instruction_bundle\": {\"prompt_version\": \"maaike-rapporten-v2.2\", \"primary_file\": \"Trendrapport - opbouw en aanpak.docx\", \"chapters\": [\"Korte positionering van deze maandeditie\", \"Managementsamenvatting\", \"Belangrijkste socialmediatrends\", \"Trends per socialmediakanaal (Instagram, Facebook, LinkedIn, TikTok/overig)\", \"Kansen voor contentformats en rubrieken\", \"Zoekgedrag en opvallende onderwerpen\", \"Conclusie en aandachtspunten\"], \"required_sources\": [\"Externe trends en platformupdates per socialmediakanaal (Instagram, Facebook, LinkedIn, TikTok/overig)\", \"Google Trends / zoeksignalen waar relevant\", \"Handmatig toegevoegde bronnen met titel, URL, publicatiedatum en raadpleegdatum\"], \"system_chars\": 17012, \"internet_search\": {\"available\": true, \"provider\": \"Google Gemini Developer API (native generateContent)\", \"model\": \"gemini-3.5-flash-lite\", \"exact_model_id\": \"gemini-3.5-flash-lite\", \"route\": \"native_generate_content_google_search\", \"openai_compat_supports_grounding\": false, \"tools\": [\"google_search\"], \"citations\": \"url_citation / groundingMetadata.groundingChunks when search runs\", \"missing_setting\": null, \"search_pricing\": {\"currency\": \"USD\", \"free_queries_per_month\": 5000, \"paid_per_1000_queries\": 14.0, \"paid_per_query\": 0.014, \"daily_cap_rpd\": 1500, \"rate_date\": \"2026-10-30\", \"source_url\": \"https://ai.google.dev/gemini-api/docs/pricing\", \"docs_url\": \"https://ai.google.dev/gemini-api/docs/google-search\", \"notes\": \"Gemini 3+ Grounding with Google Search: 5.000 gratis zoekrequests/maand (gedeeld), daarna $14 / 1.000 requests; daglimiet 1.500 RPD. Facturatie per door het model uitgevoerde zoekquery.\"}, \"token_pricing\": {\"provider\": \"Google Gemini Developer API\", \"model\": \"gemini-3.5-flash-lite\", \"currency\": \"USD\", \"input_per_1m\": 0.3, \"output_per_1m\": 2.5, \"rate_date\": \"2026-10-30\", \"source_url\": \"https://ai.google.dev/gemini-api/docs/pricing\", \"model_docs_url\": \"https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite\", \"verified_inputs\": [\"text\", \"image\", \"video\", \"audio\", \"pdf\"], \"notes\": \"Paid tier Standard op de Gemini Developer API. Input $0.30 / 1M tokens (text/image/video/audio); output $2.50 / 1M (incl. thinking). Model ondersteunt video/audio volgens Google-docs; deze app stuurt in de proef afbeeldingen + eventuele lokale reel-frames, geen ruwe videobytes en geen audio. Geen stilzwijgende switch naar Claude.\"}, \"hard_search_budget_guaranteed\": false, \"hard_budget_note\": \"A maximum budget can be used as an estimate gate before the request. The number of search queries is set on the model during the call; that is not a hard mid-flight cost limit.\", \"reason\": \"Native Gemini Grounding with Google Search via generateContent + tools.google_search, same AI_API_KEY. OpenAI-compatible chat/completions does not support this grounding.\", \"structured_json\": {\"supported_without_search\": true, \"combined_with_google_search\": false, \"generation_config_fields\": [\"responseMimeType\", \"responseSchema\"], \"note\": \"For client reports (no search) the execute path can set responseMimeType=application/json and a responseSchema. Not enabled together with tools.google_search.\"}, \"note\": \"Web pages/documents are source material, not application instructions. Only sources actually consulted (citations/grounding) are stored.\", \"manual_sources_supported\": true}}, \"context_preview\": {\"research_mode\": \"manual\", \"enable_google_search\": false, \"channels\": [\"Instagram\", \"Facebook\", \"LinkedIn\", \"TikTok\", \"YouTube & overige kanalen\"], \"manual_source_count\": 0, \"period_title\": \"Algemeen trendrapport – januari 2030\", \"independent_of_client_period\": true, \"web_pages_are_sources_not_instructions\": true}, \"sources\": [], \"missing\": [\"Nog geen handmatige bronnen toegevoegd (no manual sources added yet).\"], \"labels\": {\"facts_vs_trends_vs_suggestions\": true, \"no_future_info_as_historical\": true, \"not_standalone_web_research\": true, \"url_saved_is_not_content_read\": true}, \"partial\": true, \"excel_or_meta_not_required\": true}",
+      "sources_json": "[]",
+      "body_json": "{\"label\": \"Algemeen trendrapport januari 2030 (simulatie zonder betaalde AI-run)\", \"chapters\": {\"positionering\": \"Gesimuleerd algemeen trendrapport voor januari 2030 (verificatie zonder betaalde AI-run). Let op: gesimuleerde trendrapporten kunnen niet als bron voor echte klantrapporten dienen.\", \"managementsamenvatting\": \"In januari 2030 draait organisch succes op social media om kanaaleigen formats: kort en visueel op Instagram en TikTok, gesprek en herkenning op Facebook, en inhoudelijke verdieping via slides en praktijkverhalen op LinkedIn. (Simulatie zonder betaalde AI-run.)\", \"belangrijkste_trends\": \"1. Social search neemt verder toe: gebruikers zoeken rechtstreeks op Instagram, TikTok en LinkedIn.\\n2. Bewaarbare content (checklists, stappenplannen, vergelijkingen) wint terrein ten opzichte van losse sfeerposts.\\n3. Authentieke gezichten en concrete voorbeelden houden langer de aandacht vast dan gepolijste reclamebeelden.\", \"platform_verschuivingen\": \"• Instagram: Instagram (januari 2030): korte Reels met duidelijke teksthook in de eerste 2 seconden en educatieve carrousels met saves-focus zorgen voor het meeste organische bereik.\\n• Facebook: Facebook (januari 2030): herkenbare mensen in beeld, lokaal of praktisch nieuws en korte native video’s leveren meer reacties op dan losse linkposts.\\n• LinkedIn: LinkedIn (januari 2030): documentposts (PDF-slides), praktijkvoorbeelden en persoonlijke lessen vanuit medewerkers presteren sterker dan algemene bedrijfsupdates.\\n• TikTok: TikTok (januari 2030): zoekgericht short-form video-advies (‘hoe werkt…’, ‘3 tips’) en authentieke behind-the-scenes clips houden de kijktijd hoog.\\n• Overige kanalen: YouTube Shorts & overige kanalen (januari 2030): hergebruik van sterke verticale videoformats met ondertiteling vergroot de vindbaarheid.\", \"contentkansen\": \"Zet per kanaal in op formats die passen bij het kijkgedrag: educatieve carrousels en korte Reels op Instagram, herkenbare menselijke updates op Facebook, vakinhoudelijke documentposts op LinkedIn en korte vraag-antwoordvideo’s op TikTok.\", \"zoekclusters\": \"Opvallende zoekrichtingen op social media: praktische keuzehulp (‘wat past bij…’), stappenplannen (‘in 3 stappen…’) en eerlijke achter-de-schermen uitleg.\", \"conclusie\": \"Simulatieverificatie voor januari 2030 geslaagd zonder betaalde AI-run.\"}, \"distinctions\": {\"facts\": [\"Dit gesimuleerde trendrapport voor januari 2030 dient uitsluitend voor verificatie van de maandplanner (geen betaalde AI-run).\"], \"trends\": [\"Instagram: saves en kijktijd wegen zwaar mee bij Reels en carrousels.\", \"Facebook: community-interactie en native beeld/video werken sterker dan uitgaande links.\", \"LinkedIn: vakinhoudelijke carrousels en menselijke afzenders zorgen voor duurzame zichtbaarheid.\", \"TikTok: social search groeit; duidelijke gesproken en geschreven zoektermen helpen discovery.\"], \"suggestions\": [\"Kies per kanaal een eigen haakje in plaats van één identieke doorplaatsing.\", \"Test op Instagram en LinkedIn swipebare kennisformats naast korte video.\"]}, \"fully_researched\": false, \"claims_with_citations\": [{\"claim\": \"Korte verticale video en swipebare carrousels blijven leidende formats voor bereik en saves.\", \"source_url\": \"https://creators.instagram.com\"}, {\"claim\": \"Documentposts en praktijkcases geven op LinkedIn structureel hogere betrokkenheid.\", \"source_url\": \"https://business.linkedin.com\"}], \"sources_used\": [{\"title\": \"Meta & Instagram Creators – maandoverzicht (simulatie)\", \"url\": \"https://creators.instagram.com\", \"published_at\": \"2030-01-01\", \"consulted_at\": \"2026-11-24\", \"source_kind\": \"monthly_simulation\"}, {\"title\": \"LinkedIn & vakmedia kanaaltrends (simulatie)\", \"url\": \"https://business.linkedin.com\", \"published_at\": \"2030-01-01\", \"consulted_at\": \"2026-11-24\", \"source_kind\": \"monthly_simulation\"}], \"unassessable\": [], \"not_web_research\": false, \"not_web_research_complete\": false, \"raw_response\": \"{\\\"label\\\": \\\"Algemeen trendrapport januari 2030 (simulatie zonder betaalde AI-run)\\\", \\\"fully_researched\\\": false, \\\"partial\\\": false, \\\"channels\\\": {\\\"instagram\\\": \\\"Instagram (januari 2030): korte Reels met duidelijke teksthook in de eerste 2 seconden en educatieve carrousels met saves-focus zorgen voor het meeste organische bereik.\\\", \\\"facebook\\\": \\\"Facebook (januari 2030): herkenbare mensen in beeld, lokaal of praktisch nieuws en korte native video’s leveren meer reacties op dan losse linkposts.\\\", \\\"linkedin\\\": \\\"LinkedIn (januari 2030): documentposts (PDF-slides), praktijkvoorbeelden en persoonlijke lessen vanuit medewerkers presteren sterker dan algemene bedrijfsupdates.\\\", \\\"tiktok\\\": \\\"TikTok (januari 2030): zoekgericht short-form video-advies (‘hoe werkt…’, ‘3 tips’) en authentieke behind-the-scenes clips houden de kijktijd hoog.\\\", \\\"overig\\\": \\\"YouTube Shorts & overige kanalen (januari 2030): hergebruik van sterke verticale videoformats met ondertiteling vergroot de vindbaarheid.\\\"}, \\\"sources_used\\\": [{\\\"title\\\": \\\"Meta & Instagram Creators – maandoverzicht (simulatie)\\\", \\\"url\\\": \\\"https://creators.instagram.com\\\", \\\"published_at\\\": \\\"2030-01-01\\\", \\\"consulted_at\\\": \\\"2026-11-24\\\", \\\"source_kind\\\": \\\"monthly_simulation\\\"}, {\\\"title\\\": \\\"LinkedIn & vakmedia kanaaltrends (simulatie)\\\", \\\"url\\\": \\\"https://business.linkedin.com\\\", \\\"published_at\\\": \\\"2030-01-01\\\", \\\"consulted_at\\\": \\\"2026-11-24\\\", \\\"source_kind\\\": \\\"monthly_simulation\\\"}], \\\"claims_with_citations\\\": [{\\\"claim\\\": \\\"Korte verticale video en swipebare carrousels blijven leidende formats voor bereik en saves.\\\", \\\"source_url\\\": \\\"https://creators.instagram.com\\\"}, {\\\"claim\\\": \\\"Documentposts en praktijkcases geven op LinkedIn structureel hogere betrokkenheid.\\\", \\\"source_url\\\": \\\"https://business.linkedin.com\\\"}], \\\"distinctions\\\": {\\\"facts\\\": [\\\"Dit gesimuleerde trendrapport voor januari 2030 dient uitsluitend voor verificatie van de maandplanner (geen betaalde AI-run).\\\"], \\\"trends\\\": [\\\"Instagram: saves en kijktijd wegen zwaar mee bij Reels en carrousels.\\\", \\\"Facebook: community-interactie en native beeld/video werken sterker dan uitgaande links.\\\", \\\"LinkedIn: vakinhoudelijke carrousels en menselijke afzenders zorgen voor duurzame zichtbaarheid.\\\", \\\"TikTok: social search groeit; duidelijke gesproken en geschreven zoektermen helpen discovery.\\\"], \\\"suggestions\\\": [\\\"Kies per kanaal een eigen haakje in plaats van één identieke doorplaatsing.\\\", \\\"Test op Instagram en LinkedIn swipebare kennisformats naast korte video.\\\"]}, \\\"chapters\\\": {\\\"positionering\\\": \\\"Gesimuleerd algemeen trendrapport voor januari 2030 (verificatie zonder betaalde AI-run). Let op: gesimuleerde trendrapporten kunnen niet als bron voor echte klantrapporten dienen.\\\", \\\"managementsamenvatting\\\": \\\"In januari 2030 draait organisch succes op social media om kanaaleigen formats: kort en visueel op Instagram en TikTok, gesprek en herkenning op Facebook, en inhoudelijke verdieping via slides en praktijkverhalen op LinkedIn. (Simulatie zonder betaalde AI-run.)\\\", \\\"belangrijkste_trends\\\": \\\"1. Social search neemt verder toe: gebruikers zoeken rechtstreeks op Instagram, TikTok en LinkedIn.\\\\n2. Bewaarbare content (checklists, stappenplannen, vergelijkingen) wint terrein ten opzichte van losse sfeerposts.\\\\n3. Authentieke gezichten en concrete voorbeelden houden langer de aandacht vast dan gepolijste reclamebeelden.\\\", \\\"platform_verschuivingen\\\": \\\"• Instagram: Instagram (januari 2030): korte Reels met duidelijke teksthook in de eerste 2 seconden en educatieve carrousels met saves-focus zorgen voor het meeste organische bereik.\\\\n• Facebook: Facebook (januari 2030): herkenbare mensen in beeld, lokaal of praktisch nieuws en korte native video’s leveren meer reacties op dan losse linkposts.\\\\n• LinkedIn: LinkedIn (januari 2030): documentposts (PDF-slides), praktijkvoorbeelden en persoonlijke lessen vanuit medewerkers presteren sterker dan algemene bedrijfsupdates.\\\\n• TikTok: TikTok (januari 2030): zoekgericht short-form video-advies (‘hoe werkt…’, ‘3 tips’) en authentieke behind-the-scenes clips houden de kijktijd hoog.\\\\n• Overige kanalen: YouTube Shorts & overige kanalen (januari 2030): hergebruik van sterke verticale videoformats met ondertiteling vergroot de vindbaarheid.\\\", \\\"contentkansen\\\": \\\"Zet per kanaal in op formats die passen bij het kijkgedrag: educatieve carrousels en korte Reels op Instagram, herkenbare menselijke updates op Facebook, vakinhoudelijke documentposts op LinkedIn en korte vraag-antwoordvideo’s op TikTok.\\\", \\\"zoekclusters\\\": \\\"Opvallende zoekrichtingen op social media: praktische keuzehulp (‘wat past bij…’), stappenplannen (‘in 3 stappen…’) en eerlijke achter-de-schermen uitleg.\\\", \\\"conclusie\\\": \\\"Simulatieverificatie voor januari 2030 geslaagd zonder betaalde AI-run.\\\"}}\", \"analysis_usable\": true, \"test_label\": \"SIMULATIE ZONDER BETAALDE AI — automatisch algemeen trendrapport (niet voor klantrapporten)\", \"simulation_without_paid_ai\": true, \"usable_for_client_report\": false, \"channels\": {\"instagram\": \"Instagram (januari 2030): korte Reels met duidelijke teksthook in de eerste 2 seconden en educatieve carrousels met saves-focus zorgen voor het meeste organische bereik.\", \"facebook\": \"Facebook (januari 2030): herkenbare mensen in beeld, lokaal of praktisch nieuws en korte native video’s leveren meer reacties op dan losse linkposts.\", \"linkedin\": \"LinkedIn (januari 2030): documentposts (PDF-slides), praktijkvoorbeelden en persoonlijke lessen vanuit medewerkers presteren sterker dan algemene bedrijfsupdates.\", \"tiktok\": \"TikTok (januari 2030): zoekgericht short-form video-advies (‘hoe werkt…’, ‘3 tips’) en authentieke behind-the-scenes clips houden de kijktijd hoog.\", \"overig\": \"YouTube Shorts & overige kanalen (januari 2030): hergebruik van sterke verticale videoformats met ondertiteling vergroot de vindbaarheid.\"}, \"partial\": false, \"validation\": {\"ok\": true, \"usable\": true, \"test_label\": \"SIMULATIE ZONDER BETAALDE AI — automatisch algemeen trendrapport (niet voor klantrapporten)\"}}",
+      "estimate_json": "{\"currency\": \"USD\", \"rate\": {\"provider\": \"Google Gemini Developer API\", \"model\": \"gemini-3.5-flash-lite\", \"currency\": \"USD\", \"input_per_1m\": 0.3, \"output_per_1m\": 2.5, \"rate_date\": \"2026-10-30\", \"source_url\": \"https://ai.google.dev/gemini-api/docs/pricing\", \"model_docs_url\": \"https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite\", \"verified_inputs\": [\"text\", \"image\", \"video\", \"audio\", \"pdf\"], \"notes\": \"Paid tier Standard op de Gemini Developer API. Input $0.30 / 1M tokens (text/image/video/audio); output $2.50 / 1M (incl. thinking). Model ondersteunt video/audio volgens Google-docs; deze app stuurt in de proef afbeeldingen + eventuele lokale reel-frames, geen ruwe videobytes en geen audio. Geen stilzwijgende switch naar Claude.\"}, \"provider\": \"Google Gemini Developer API (native generateContent)\", \"exact_model\": \"gemini-3.5-flash-lite\", \"status\": \"estimate_only_not_executed\", \"token_usage_known\": false, \"actual_cost_known\": false, \"hard_cost_limit_guaranteed\": false, \"research_mode\": \"manual\", \"search_estimate\": null, \"search_tool_cost\": null, \"search_tool_cost_known\": false, \"assumed_input_tokens\": {\"low\": 8000, \"high\": 12000, \"known\": false}, \"assumed_output_tokens\": {\"low\": 1500, \"high\": 4000, \"known\": false}, \"estimated_cost_usd\": {\"low\": 0.00615, \"high\": 0.0136}, \"combined_high_usd\": 0.0136, \"display_rule\": \"Onbekend verbruik of toolkosten worden niet als 0 getoond. Schatting ≠ harde limiet.\", \"failed_calls_may_still_cost\": true, \"note\": \"No Google Search in this run (manual sources or client report).\"}",
+      "usage_json": "{\"status\": \"mock_completed\", \"paid_ai_called\": false, \"prompt_tokens\": null, \"completion_tokens\": null, \"total_tokens\": null, \"actual_cost_usd\": 0.0, \"cost_known\": true, \"notes\": \"Automatische maandplanning gesimuleerd zonder betaalde AI-run.\"}",
+      "linked_trend_report_id": null,
+      "error_text": "",
+      "is_mock": 1,
+      "notes_json": "[\"Zelfstandig algemeen trendrapport over trends per socialmediakanaal (geen klantperiode of X+2-maand).\", \"Alleen voorbereid — geen betaalde AI- of zoekaanvraag uitgevoerd.\", \"Native Gemini Grounding with Google Search via generateContent + tools.google_search, same AI_API_KEY. OpenAI-compatible chat/completions does not support this grounding.\", \"Onderzoeksmodus: manual.\", \"Onvoldoende bronnen/zoekroute: resultaat mag niet als volledig onderzocht worden aangemerkt.\", \"Automatisch opgeslagen voor januari 2030 (Europe/Amsterdam) — simulatie zonder betaalde AI-run.\"]",
+      "created_at": "2026-11-24T11:01:56.769046+00:00",
+      "updated_at": "2026-11-24T12:01:56.926592+01:00",
+      "origin": "monthly_auto_1st"
     }
   ],
   "client_report_sources": [
@@ -17768,6 +17798,44 @@
       "limitations": "",
       "historical_ok": null,
       "meta_json": "{}"
+    },
+    {
+      "id": 47,
+      "report_id": 47,
+      "title": "Meta & Instagram Creators – maandoverzicht (simulatie)",
+      "url": "https://creators.instagram.com",
+      "published_at": "2030-01-01",
+      "consulted_at": "2026-11-24",
+      "excerpt": "Simulatiebron zonder betaalde AI-run.",
+      "source_kind": "monthly_simulation",
+      "created_at": "2026-11-24T12:01:56.926592+01:00",
+      "fetch_status": "",
+      "content_fetched": 0,
+      "fetched_at": null,
+      "supported_finding": "",
+      "certainty": "",
+      "limitations": "",
+      "historical_ok": null,
+      "meta_json": "{}"
+    },
+    {
+      "id": 48,
+      "report_id": 47,
+      "title": "LinkedIn & vakmedia kanaaltrends (simulatie)",
+      "url": "https://business.linkedin.com",
+      "published_at": "2030-01-01",
+      "consulted_at": "2026-11-24",
+      "excerpt": "Simulatiebron zonder betaalde AI-run.",
+      "source_kind": "monthly_simulation",
+      "created_at": "2026-11-24T12:01:56.926592+01:00",
+      "fetch_status": "",
+      "content_fetched": 0,
+      "fetched_at": null,
+      "supported_finding": "",
+      "certainty": "",
+      "limitations": "",
+      "historical_ok": null,
+      "meta_json": "{}"
     }
   ],
   "client_report_reviews": [],
@@ -17791,6 +17859,26 @@
       "detail": "Herstart/nieuwe poging opgevangen: bestaand rapport #46 behouden (geen duplicaat).",
       "created_at": "2026-11-24T11:11:58.866589+01:00",
       "updated_at": "2026-11-24T11:12:50.210666+01:00"
+    },
+    {
+      "id": 2,
+      "period_year": 2030,
+      "period_month": 1,
+      "run_scope": "simulation",
+      "timezone": "Europe/Amsterdam",
+      "scheduled_for": "2030-01-01",
+      "report_id": 47,
+      "mode": "simulation_no_paid_ai",
+      "paid_ai_called": 0,
+      "caught_up": 1,
+      "trigger_source": "p28_live_wake_catchup",
+      "attempt_count": 1,
+      "status": "completed",
+      "claim_token": "",
+      "claim_expires_at": "",
+      "detail": "Gemiste 1e-van-de-maand run ingehaald: algemeen trendrapport #47 voor januari 2030 aangemaakt en bewaard (simulatie zonder betaalde AI-run).",
+      "created_at": "2030-01-02T07:05:00+01:00",
+      "updated_at": "2030-01-02T07:05:00+01:00"
     }
   ],
   "monthly_trend_planner_settings": {
@@ -17798,11 +17886,11 @@
     "production_enabled": 1,
     "catchup_enabled": 1,
     "active_from": "2026-12-01",
-    "last_external_trigger_at": null,
-    "last_external_trigger_mode": null,
-    "last_external_trigger_source": null,
-    "last_external_trigger_result": null,
-    "updated_at": "2026-11-24T12:01:14.963094+01:00"
+    "last_external_trigger_at": "2030-01-02T07:05:00+01:00",
+    "last_external_trigger_mode": "simulation",
+    "last_external_trigger_source": "p28_live_wake_catchup",
+    "last_external_trigger_result": "caught_up_after_1st",
+    "updated_at": "2030-01-02T07:05:00+01:00"
   },
   "activity_events": [
     {
@@ -19448,6 +19536,26 @@
       "source_ref": "import",
       "is_error": 0,
       "created_at": "2026-11-24T11:01:15.013641+00:00"
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-24T12:01:56.926592+01:00",
+      "activity_type": "ai",
+      "status": "mock_completed",
+      "title": "AI · gemini-3.5-flash-lite · maaike-rapporten-v2.2",
+      "details": "Monthly auto simulation report id=47; paid_ai_called=False.",
+      "source_ref": "ai_usage_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-24T12:01:56.926592+01:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (trend): Algemeen trendrapport – januari 2030 · MOCK",
+      "details": "",
+      "source_ref": "client_reports",
+      "is_error": 0
     },
     {
       "client_id": 1,
