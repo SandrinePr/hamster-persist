@@ -1,7 +1,7 @@
 {
   "format": "maaike-dashboard-backup",
   "version": 1,
-  "exported_at": "2026-11-24T10:11:59.089248+00:00",
+  "exported_at": "2026-11-24T10:12:50.596253+00:00",
   "secrets_excluded": true,
   "secret_tables_omitted": [
     "client_meta_secrets"
@@ -17820,11 +17820,11 @@
       "report_id": 46,
       "mode": "simulation_no_paid_ai",
       "paid_ai_called": 0,
-      "attempt_count": 1,
+      "attempt_count": 2,
       "status": "completed",
-      "detail": "Algemeen trendrapport #46 voor december 2027 aangemaakt en bewaard (simulatie zonder betaalde AI-run).",
+      "detail": "Herstart/nieuwe poging opgevangen: bestaand rapport #46 behouden (geen duplicaat).",
       "created_at": "2026-11-24T11:11:58.866589+01:00",
-      "updated_at": "2026-11-24T11:11:58.866589+01:00"
+      "updated_at": "2026-11-24T11:12:50.210666+01:00"
     }
   ],
   "activity_events": [
