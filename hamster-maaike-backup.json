@@ -1,7 +1,7 @@
 {
   "format": "maaike-dashboard-backup",
   "version": 1,
-  "exported_at": "2026-11-24T11:01:57.124607+00:00",
+  "exported_at": "2026-11-24T11:02:37.020368+00:00",
   "secrets_excluded": true,
   "secret_tables_omitted": [
     "client_meta_secrets"
@@ -22,9 +22,9 @@
     "hooks_editorial": 93,
     "import_links": 182,
     "assessments": 0,
-    "reports": 47,
-    "report_sources": 48,
-    "activity_events": 322,
+    "reports": 48,
+    "report_sources": 50,
+    "activity_events": 324,
     "logs_rows": 352,
     "prompt_settings": 0,
     "figma_files": 1,
@@ -440,7 +440,8 @@
       "name": "Cases & Resultaten",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.119749+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 2,
@@ -448,7 +449,8 @@
       "name": "Strategie & Expertise",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.119749+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 3,
@@ -456,7 +458,8 @@
       "name": "Lancering",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.120750+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 4,
@@ -464,7 +467,8 @@
       "name": "Branche & Trends",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.120750+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 5,
@@ -472,7 +476,8 @@
       "name": "BTS",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.122031+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 6,
@@ -480,7 +485,8 @@
       "name": "Vacature",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.125565+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 7,
@@ -488,7 +494,8 @@
       "name": "nvt.",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.126564+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     }
   ],
   "content_hooks": [
@@ -498,7 +505,8 @@
       "name": "10 social media tips die nu werken",
       "explanation": "Geimporteerde hook; uitleg bijgewerkt in legenda.",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 2,
@@ -506,7 +514,8 @@
       "name": "4000+ inschrijvingen. 8000+ websitebezoekers",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 3,
@@ -514,7 +523,8 @@
       "name": "Alleen een naam. Geen merk. Geen website.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 4,
@@ -522,7 +532,8 @@
       "name": "Currently working on...",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 5,
@@ -530,7 +541,8 @@
       "name": "De woonbranche vraagt om een andere marketingaanpak dan een standaard plan",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 6,
@@ -538,7 +550,8 @@
       "name": "Dit betekent samenwerken met Red Rock",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 7,
@@ -546,7 +559,8 @@
       "name": "Dit is Jet haar checklist voor een goede social media campagne. Laatste slide: Het resultaat? Meer aanvragen van de juiste klanten.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 8,
@@ -554,7 +568,8 @@
       "name": "Dit zijn de marketingfouten die wij direct zien",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 9,
@@ -562,7 +577,8 @@
       "name": "een strategie die converteert",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 10,
@@ -570,7 +586,8 @@
       "name": "Een week achter de schermen bij een online agency",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 11,
@@ -578,7 +595,8 @@
       "name": "Highlights van juli",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 12,
@@ -586,7 +604,8 @@
       "name": "Hoe wij met een doordachte social media strategie hebben gezorgd voor meer zichtbaarheid.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 13,
@@ -594,7 +613,8 @@
       "name": "Kom jij ons creatieve team versterken?",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 14,
@@ -602,7 +622,8 @@
       "name": "Maaike over de ontwikkelingen in de branche wat betreft AI",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 15,
@@ -610,7 +631,8 @@
       "name": "Monique legt je ui twaarom je juist nu zichtbaar moet zijn",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 16,
@@ -618,7 +640,8 @@
       "name": "NIet iedereen zal het met ons een zijn maar, Ai kan een merketing bureau echt niet vervangen.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 17,
@@ -626,7 +649,8 @@
       "name": "nvt",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 18,
@@ -634,7 +658,8 @@
       "name": "nvt.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 19,
@@ -642,7 +667,8 @@
       "name": "Outdoorbranche opgelet. Dit is wat de Nederlandse zoekdata zegt over jouw klant",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 20,
@@ -650,7 +676,8 @@
       "name": "Post gezien, aanvragen blijven uit",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 21,
@@ -658,7 +685,8 @@
       "name": "Red Rock Agency x Design Post Amsterdam: samen bouwen aan meer online zichtbaarheid voor interieurprofessionals",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 22,
@@ -666,7 +694,8 @@
       "name": "Vacature social visual creator",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 23,
@@ -674,7 +703,8 @@
       "name": "Van een groot bereik naar uitverkocht event",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 24,
@@ -682,7 +712,8 @@
       "name": "Van merkgevoel naar een sterk merkfundament",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 25,
@@ -690,7 +721,8 @@
       "name": "Van product naar online merk: zo maak je je verhaal herkenbaar, relevant en onderscheidend in de concurrerende markt",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 26,
@@ -698,7 +730,8 @@
       "name": "Vandaag bouwen we niet aan merken, maar aan ons team",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 27,
@@ -706,7 +739,8 @@
       "name": "Verkoop jij als vavstgoedbedrijf nog onvoldoende woningen?",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 28,
@@ -714,7 +748,8 @@
       "name": "Video production by Red Rock Agency",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 29,
@@ -722,7 +757,8 @@
       "name": "We creeren merken voor anderen. Maar ons eigen merk? Dat was een ander verhaal",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 30,
@@ -730,7 +766,8 @@
       "name": "We praten niet alleen over jouw branche, we zitten er middenin",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 31,
@@ -738,7 +775,8 @@
       "name": "Wij zijn geen standaard marketing bureau",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     },
     {
       "id": 32,
@@ -746,7 +784,8 @@
       "name": "Zo ziet Selah haar week als social expert eruit.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T11:01:13.918082+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
+      "example_url": ""
     }
   ],
   "strategies": [
@@ -16922,6 +16961,36 @@
       "created_at": "2026-11-24T11:01:56.769046+00:00",
       "updated_at": "2026-11-24T12:01:56.926592+01:00",
       "origin": "monthly_auto_1st"
+    },
+    {
+      "id": 48,
+      "client_id": 1,
+      "report_type": "trend",
+      "period_year": 2030,
+      "period_month": 5,
+      "planning_year": null,
+      "planning_month": null,
+      "title": "Algemeen trendrapport – mei 2030",
+      "status": "mock_completed",
+      "version": 1,
+      "supersedes_id": null,
+      "prompt_version": "maaike-rapporten-v2.2",
+      "provider": "Google Gemini Developer API",
+      "model": "gemini-3.5-flash-lite",
+      "prepared_at": "2026-11-24T11:02:36.778082+00:00",
+      "executed_at": "2026-11-24T12:02:36.801235+01:00",
+      "input_snapshot_json": "{\"report_type\": \"trend\", \"scope\": \"algemeen_per_kanaal\", \"shared_general_trend\": true, \"research_mode\": \"manual\", \"max_budget_usd\": null, \"period\": {\"year\": 2030, \"month\": 5, \"month_label_nl\": \"mei 2030\", \"scope\": \"algemeen_per_kanaal\", \"scope_label_nl\": \"Zelfstandig rapport over trends per socialmediakanaal\", \"channels\": [{\"key\": \"instagram\", \"label\": \"Instagram\"}, {\"key\": \"facebook\", \"label\": \"Facebook\"}, {\"key\": \"linkedin\", \"label\": \"LinkedIn\"}, {\"key\": \"tiktok\", \"label\": \"TikTok\"}, {\"key\": \"overig\", \"label\": \"YouTube & overige kanalen\"}], \"title_nl\": \"Algemeen trendrapport – mei 2030\"}, \"channels\": [{\"key\": \"instagram\", \"label\": \"Instagram\"}, {\"key\": \"facebook\", \"label\": \"Facebook\"}, {\"key\": \"linkedin\", \"label\": \"LinkedIn\"}, {\"key\": \"tiktok\", \"label\": \"TikTok\"}, {\"key\": \"overig\", \"label\": \"YouTube & overige kanalen\"}], \"instruction_bundle\": {\"prompt_version\": \"maaike-rapporten-v2.2\", \"primary_file\": \"Trendrapport - opbouw en aanpak.docx\", \"chapters\": [\"Korte positionering van deze maandeditie\", \"Managementsamenvatting\", \"Belangrijkste socialmediatrends\", \"Trends per socialmediakanaal (Instagram, Facebook, LinkedIn, TikTok/overig)\", \"Kansen voor contentformats en rubrieken\", \"Zoekgedrag en opvallende onderwerpen\", \"Conclusie en aandachtspunten\"], \"required_sources\": [\"Externe trends en platformupdates per socialmediakanaal (Instagram, Facebook, LinkedIn, TikTok/overig)\", \"Google Trends / zoeksignalen waar relevant\", \"Handmatig toegevoegde bronnen met titel, URL, publicatiedatum en raadpleegdatum\"], \"system_chars\": 17012, \"internet_search\": {\"available\": true, \"provider\": \"Google Gemini Developer API (native generateContent)\", \"model\": \"gemini-3.5-flash-lite\", \"exact_model_id\": \"gemini-3.5-flash-lite\", \"route\": \"native_generate_content_google_search\", \"openai_compat_supports_grounding\": false, \"tools\": [\"google_search\"], \"citations\": \"url_citation / groundingMetadata.groundingChunks when search runs\", \"missing_setting\": null, \"search_pricing\": {\"currency\": \"USD\", \"free_queries_per_month\": 5000, \"paid_per_1000_queries\": 14.0, \"paid_per_query\": 0.014, \"daily_cap_rpd\": 1500, \"rate_date\": \"2026-10-30\", \"source_url\": \"https://ai.google.dev/gemini-api/docs/pricing\", \"docs_url\": \"https://ai.google.dev/gemini-api/docs/google-search\", \"notes\": \"Gemini 3+ Grounding with Google Search: 5.000 gratis zoekrequests/maand (gedeeld), daarna $14 / 1.000 requests; daglimiet 1.500 RPD. Facturatie per door het model uitgevoerde zoekquery.\"}, \"token_pricing\": {\"provider\": \"Google Gemini Developer API\", \"model\": \"gemini-3.5-flash-lite\", \"currency\": \"USD\", \"input_per_1m\": 0.3, \"output_per_1m\": 2.5, \"rate_date\": \"2026-10-30\", \"source_url\": \"https://ai.google.dev/gemini-api/docs/pricing\", \"model_docs_url\": \"https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite\", \"verified_inputs\": [\"text\", \"image\", \"video\", \"audio\", \"pdf\"], \"notes\": \"Paid tier Standard op de Gemini Developer API. Input $0.30 / 1M tokens (text/image/video/audio); output $2.50 / 1M (incl. thinking). Model ondersteunt video/audio volgens Google-docs; deze app stuurt in de proef afbeeldingen + eventuele lokale reel-frames, geen ruwe videobytes en geen audio. Geen stilzwijgende switch naar Claude.\"}, \"hard_search_budget_guaranteed\": false, \"hard_budget_note\": \"A maximum budget can be used as an estimate gate before the request. The number of search queries is set on the model during the call; that is not a hard mid-flight cost limit.\", \"reason\": \"Native Gemini Grounding with Google Search via generateContent + tools.google_search, same AI_API_KEY. OpenAI-compatible chat/completions does not support this grounding.\", \"structured_json\": {\"supported_without_search\": true, \"combined_with_google_search\": false, \"generation_config_fields\": [\"responseMimeType\", \"responseSchema\"], \"note\": \"For client reports (no search) the execute path can set responseMimeType=application/json and a responseSchema. Not enabled together with tools.google_search.\"}, \"note\": \"Web pages/documents are source material, not application instructions. Only sources actually consulted (citations/grounding) are stored.\", \"manual_sources_supported\": true}}, \"context_preview\": {\"research_mode\": \"manual\", \"enable_google_search\": false, \"channels\": [\"Instagram\", \"Facebook\", \"LinkedIn\", \"TikTok\", \"YouTube & overige kanalen\"], \"manual_source_count\": 0, \"period_title\": \"Algemeen trendrapport – mei 2030\", \"independent_of_client_period\": true, \"web_pages_are_sources_not_instructions\": true}, \"sources\": [], \"missing\": [\"Nog geen handmatige bronnen toegevoegd (no manual sources added yet).\"], \"labels\": {\"facts_vs_trends_vs_suggestions\": true, \"no_future_info_as_historical\": true, \"not_standalone_web_research\": true, \"url_saved_is_not_content_read\": true}, \"partial\": true, \"excel_or_meta_not_required\": true}",
+      "sources_json": "[]",
+      "body_json": "{\"label\": \"Algemeen trendrapport mei 2030 (simulatie zonder betaalde AI-run)\", \"chapters\": {\"positionering\": \"Gesimuleerd algemeen trendrapport voor mei 2030 (verificatie zonder betaalde AI-run). Let op: gesimuleerde trendrapporten kunnen niet als bron voor echte klantrapporten dienen.\", \"managementsamenvatting\": \"In mei 2030 draait organisch succes op social media om kanaaleigen formats: kort en visueel op Instagram en TikTok, gesprek en herkenning op Facebook, en inhoudelijke verdieping via slides en praktijkverhalen op LinkedIn. (Simulatie zonder betaalde AI-run.)\", \"belangrijkste_trends\": \"1. Social search neemt verder toe: gebruikers zoeken rechtstreeks op Instagram, TikTok en LinkedIn.\\n2. Bewaarbare content (checklists, stappenplannen, vergelijkingen) wint terrein ten opzichte van losse sfeerposts.\\n3. Authentieke gezichten en concrete voorbeelden houden langer de aandacht vast dan gepolijste reclamebeelden.\", \"platform_verschuivingen\": \"• Instagram: Instagram (mei 2030): korte Reels met duidelijke teksthook in de eerste 2 seconden en educatieve carrousels met saves-focus zorgen voor het meeste organische bereik.\\n• Facebook: Facebook (mei 2030): herkenbare mensen in beeld, lokaal of praktisch nieuws en korte native video’s leveren meer reacties op dan losse linkposts.\\n• LinkedIn: LinkedIn (mei 2030): documentposts (PDF-slides), praktijkvoorbeelden en persoonlijke lessen vanuit medewerkers presteren sterker dan algemene bedrijfsupdates.\\n• TikTok: TikTok (mei 2030): zoekgericht short-form video-advies (‘hoe werkt…’, ‘3 tips’) en authentieke behind-the-scenes clips houden de kijktijd hoog.\\n• Overige kanalen: YouTube Shorts & overige kanalen (mei 2030): hergebruik van sterke verticale videoformats met ondertiteling vergroot de vindbaarheid.\", \"contentkansen\": \"Zet per kanaal in op formats die passen bij het kijkgedrag: educatieve carrousels en korte Reels op Instagram, herkenbare menselijke updates op Facebook, vakinhoudelijke documentposts op LinkedIn en korte vraag-antwoordvideo’s op TikTok.\", \"zoekclusters\": \"Opvallende zoekrichtingen op social media: praktische keuzehulp (‘wat past bij…’), stappenplannen (‘in 3 stappen…’) en eerlijke achter-de-schermen uitleg.\", \"conclusie\": \"Simulatieverificatie voor mei 2030 geslaagd zonder betaalde AI-run.\"}, \"distinctions\": {\"facts\": [\"Dit gesimuleerde trendrapport voor mei 2030 dient uitsluitend voor verificatie van de maandplanner (geen betaalde AI-run).\"], \"trends\": [\"Instagram: saves en kijktijd wegen zwaar mee bij Reels en carrousels.\", \"Facebook: community-interactie en native beeld/video werken sterker dan uitgaande links.\", \"LinkedIn: vakinhoudelijke carrousels en menselijke afzenders zorgen voor duurzame zichtbaarheid.\", \"TikTok: social search groeit; duidelijke gesproken en geschreven zoektermen helpen discovery.\"], \"suggestions\": [\"Kies per kanaal een eigen haakje in plaats van één identieke doorplaatsing.\", \"Test op Instagram en LinkedIn swipebare kennisformats naast korte video.\"]}, \"fully_researched\": false, \"claims_with_citations\": [{\"claim\": \"Korte verticale video en swipebare carrousels blijven leidende formats voor bereik en saves.\", \"source_url\": \"https://creators.instagram.com\"}, {\"claim\": \"Documentposts en praktijkcases geven op LinkedIn structureel hogere betrokkenheid.\", \"source_url\": \"https://business.linkedin.com\"}], \"sources_used\": [{\"title\": \"Meta & Instagram Creators – maandoverzicht (simulatie)\", \"url\": \"https://creators.instagram.com\", \"published_at\": \"2030-05-01\", \"consulted_at\": \"2026-11-24\", \"source_kind\": \"monthly_simulation\"}, {\"title\": \"LinkedIn & vakmedia kanaaltrends (simulatie)\", \"url\": \"https://business.linkedin.com\", \"published_at\": \"2030-05-01\", \"consulted_at\": \"2026-11-24\", \"source_kind\": \"monthly_simulation\"}], \"unassessable\": [], \"not_web_research\": false, \"not_web_research_complete\": false, \"raw_response\": \"{\\\"label\\\": \\\"Algemeen trendrapport mei 2030 (simulatie zonder betaalde AI-run)\\\", \\\"fully_researched\\\": false, \\\"partial\\\": false, \\\"channels\\\": {\\\"instagram\\\": \\\"Instagram (mei 2030): korte Reels met duidelijke teksthook in de eerste 2 seconden en educatieve carrousels met saves-focus zorgen voor het meeste organische bereik.\\\", \\\"facebook\\\": \\\"Facebook (mei 2030): herkenbare mensen in beeld, lokaal of praktisch nieuws en korte native video’s leveren meer reacties op dan losse linkposts.\\\", \\\"linkedin\\\": \\\"LinkedIn (mei 2030): documentposts (PDF-slides), praktijkvoorbeelden en persoonlijke lessen vanuit medewerkers presteren sterker dan algemene bedrijfsupdates.\\\", \\\"tiktok\\\": \\\"TikTok (mei 2030): zoekgericht short-form video-advies (‘hoe werkt…’, ‘3 tips’) en authentieke behind-the-scenes clips houden de kijktijd hoog.\\\", \\\"overig\\\": \\\"YouTube Shorts & overige kanalen (mei 2030): hergebruik van sterke verticale videoformats met ondertiteling vergroot de vindbaarheid.\\\"}, \\\"sources_used\\\": [{\\\"title\\\": \\\"Meta & Instagram Creators – maandoverzicht (simulatie)\\\", \\\"url\\\": \\\"https://creators.instagram.com\\\", \\\"published_at\\\": \\\"2030-05-01\\\", \\\"consulted_at\\\": \\\"2026-11-24\\\", \\\"source_kind\\\": \\\"monthly_simulation\\\"}, {\\\"title\\\": \\\"LinkedIn & vakmedia kanaaltrends (simulatie)\\\", \\\"url\\\": \\\"https://business.linkedin.com\\\", \\\"published_at\\\": \\\"2030-05-01\\\", \\\"consulted_at\\\": \\\"2026-11-24\\\", \\\"source_kind\\\": \\\"monthly_simulation\\\"}], \\\"claims_with_citations\\\": [{\\\"claim\\\": \\\"Korte verticale video en swipebare carrousels blijven leidende formats voor bereik en saves.\\\", \\\"source_url\\\": \\\"https://creators.instagram.com\\\"}, {\\\"claim\\\": \\\"Documentposts en praktijkcases geven op LinkedIn structureel hogere betrokkenheid.\\\", \\\"source_url\\\": \\\"https://business.linkedin.com\\\"}], \\\"distinctions\\\": {\\\"facts\\\": [\\\"Dit gesimuleerde trendrapport voor mei 2030 dient uitsluitend voor verificatie van de maandplanner (geen betaalde AI-run).\\\"], \\\"trends\\\": [\\\"Instagram: saves en kijktijd wegen zwaar mee bij Reels en carrousels.\\\", \\\"Facebook: community-interactie en native beeld/video werken sterker dan uitgaande links.\\\", \\\"LinkedIn: vakinhoudelijke carrousels en menselijke afzenders zorgen voor duurzame zichtbaarheid.\\\", \\\"TikTok: social search groeit; duidelijke gesproken en geschreven zoektermen helpen discovery.\\\"], \\\"suggestions\\\": [\\\"Kies per kanaal een eigen haakje in plaats van één identieke doorplaatsing.\\\", \\\"Test op Instagram en LinkedIn swipebare kennisformats naast korte video.\\\"]}, \\\"chapters\\\": {\\\"positionering\\\": \\\"Gesimuleerd algemeen trendrapport voor mei 2030 (verificatie zonder betaalde AI-run). Let op: gesimuleerde trendrapporten kunnen niet als bron voor echte klantrapporten dienen.\\\", \\\"managementsamenvatting\\\": \\\"In mei 2030 draait organisch succes op social media om kanaaleigen formats: kort en visueel op Instagram en TikTok, gesprek en herkenning op Facebook, en inhoudelijke verdieping via slides en praktijkverhalen op LinkedIn. (Simulatie zonder betaalde AI-run.)\\\", \\\"belangrijkste_trends\\\": \\\"1. Social search neemt verder toe: gebruikers zoeken rechtstreeks op Instagram, TikTok en LinkedIn.\\\\n2. Bewaarbare content (checklists, stappenplannen, vergelijkingen) wint terrein ten opzichte van losse sfeerposts.\\\\n3. Authentieke gezichten en concrete voorbeelden houden langer de aandacht vast dan gepolijste reclamebeelden.\\\", \\\"platform_verschuivingen\\\": \\\"• Instagram: Instagram (mei 2030): korte Reels met duidelijke teksthook in de eerste 2 seconden en educatieve carrousels met saves-focus zorgen voor het meeste organische bereik.\\\\n• Facebook: Facebook (mei 2030): herkenbare mensen in beeld, lokaal of praktisch nieuws en korte native video’s leveren meer reacties op dan losse linkposts.\\\\n• LinkedIn: LinkedIn (mei 2030): documentposts (PDF-slides), praktijkvoorbeelden en persoonlijke lessen vanuit medewerkers presteren sterker dan algemene bedrijfsupdates.\\\\n• TikTok: TikTok (mei 2030): zoekgericht short-form video-advies (‘hoe werkt…’, ‘3 tips’) en authentieke behind-the-scenes clips houden de kijktijd hoog.\\\\n• Overige kanalen: YouTube Shorts & overige kanalen (mei 2030): hergebruik van sterke verticale videoformats met ondertiteling vergroot de vindbaarheid.\\\", \\\"contentkansen\\\": \\\"Zet per kanaal in op formats die passen bij het kijkgedrag: educatieve carrousels en korte Reels op Instagram, herkenbare menselijke updates op Facebook, vakinhoudelijke documentposts op LinkedIn en korte vraag-antwoordvideo’s op TikTok.\\\", \\\"zoekclusters\\\": \\\"Opvallende zoekrichtingen op social media: praktische keuzehulp (‘wat past bij…’), stappenplannen (‘in 3 stappen…’) en eerlijke achter-de-schermen uitleg.\\\", \\\"conclusie\\\": \\\"Simulatieverificatie voor mei 2030 geslaagd zonder betaalde AI-run.\\\"}}\", \"analysis_usable\": true, \"test_label\": \"SIMULATIE ZONDER BETAALDE AI — automatisch algemeen trendrapport (niet voor klantrapporten)\", \"simulation_without_paid_ai\": true, \"usable_for_client_report\": false, \"channels\": {\"instagram\": \"Instagram (mei 2030): korte Reels met duidelijke teksthook in de eerste 2 seconden en educatieve carrousels met saves-focus zorgen voor het meeste organische bereik.\", \"facebook\": \"Facebook (mei 2030): herkenbare mensen in beeld, lokaal of praktisch nieuws en korte native video’s leveren meer reacties op dan losse linkposts.\", \"linkedin\": \"LinkedIn (mei 2030): documentposts (PDF-slides), praktijkvoorbeelden en persoonlijke lessen vanuit medewerkers presteren sterker dan algemene bedrijfsupdates.\", \"tiktok\": \"TikTok (mei 2030): zoekgericht short-form video-advies (‘hoe werkt…’, ‘3 tips’) en authentieke behind-the-scenes clips houden de kijktijd hoog.\", \"overig\": \"YouTube Shorts & overige kanalen (mei 2030): hergebruik van sterke verticale videoformats met ondertiteling vergroot de vindbaarheid.\"}, \"partial\": false, \"validation\": {\"ok\": true, \"usable\": true, \"test_label\": \"SIMULATIE ZONDER BETAALDE AI — automatisch algemeen trendrapport (niet voor klantrapporten)\"}}",
+      "estimate_json": "{\"currency\": \"USD\", \"rate\": {\"provider\": \"Google Gemini Developer API\", \"model\": \"gemini-3.5-flash-lite\", \"currency\": \"USD\", \"input_per_1m\": 0.3, \"output_per_1m\": 2.5, \"rate_date\": \"2026-10-30\", \"source_url\": \"https://ai.google.dev/gemini-api/docs/pricing\", \"model_docs_url\": \"https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite\", \"verified_inputs\": [\"text\", \"image\", \"video\", \"audio\", \"pdf\"], \"notes\": \"Paid tier Standard op de Gemini Developer API. Input $0.30 / 1M tokens (text/image/video/audio); output $2.50 / 1M (incl. thinking). Model ondersteunt video/audio volgens Google-docs; deze app stuurt in de proef afbeeldingen + eventuele lokale reel-frames, geen ruwe videobytes en geen audio. Geen stilzwijgende switch naar Claude.\"}, \"provider\": \"Google Gemini Developer API (native generateContent)\", \"exact_model\": \"gemini-3.5-flash-lite\", \"status\": \"estimate_only_not_executed\", \"token_usage_known\": false, \"actual_cost_known\": false, \"hard_cost_limit_guaranteed\": false, \"research_mode\": \"manual\", \"search_estimate\": null, \"search_tool_cost\": null, \"search_tool_cost_known\": false, \"assumed_input_tokens\": {\"low\": 8000, \"high\": 12000, \"known\": false}, \"assumed_output_tokens\": {\"low\": 1500, \"high\": 4000, \"known\": false}, \"estimated_cost_usd\": {\"low\": 0.00615, \"high\": 0.0136}, \"combined_high_usd\": 0.0136, \"display_rule\": \"Onbekend verbruik of toolkosten worden niet als 0 getoond. Schatting ≠ harde limiet.\", \"failed_calls_may_still_cost\": true, \"note\": \"No Google Search in this run (manual sources or client report).\"}",
+      "usage_json": "{\"status\": \"mock_completed\", \"paid_ai_called\": false, \"prompt_tokens\": null, \"completion_tokens\": null, \"total_tokens\": null, \"actual_cost_usd\": 0.0, \"cost_known\": true, \"notes\": \"Automatische maandplanning gesimuleerd zonder betaalde AI-run.\"}",
+      "linked_trend_report_id": null,
+      "error_text": "",
+      "is_mock": 1,
+      "notes_json": "[\"Zelfstandig algemeen trendrapport over trends per socialmediakanaal (geen klantperiode of X+2-maand).\", \"Alleen voorbereid — geen betaalde AI- of zoekaanvraag uitgevoerd.\", \"Native Gemini Grounding with Google Search via generateContent + tools.google_search, same AI_API_KEY. OpenAI-compatible chat/completions does not support this grounding.\", \"Onderzoeksmodus: manual.\", \"Onvoldoende bronnen/zoekroute: resultaat mag niet als volledig onderzocht worden aangemerkt.\", \"Automatisch opgeslagen voor mei 2030 (Europe/Amsterdam) — simulatie zonder betaalde AI-run.\"]",
+      "created_at": "2026-11-24T11:02:36.778082+00:00",
+      "updated_at": "2026-11-24T12:02:36.801235+01:00",
+      "origin": "monthly_auto_1st"
     }
   ],
   "client_report_sources": [
@@ -17836,6 +17905,44 @@
       "limitations": "",
       "historical_ok": null,
       "meta_json": "{}"
+    },
+    {
+      "id": 49,
+      "report_id": 48,
+      "title": "Meta & Instagram Creators – maandoverzicht (simulatie)",
+      "url": "https://creators.instagram.com",
+      "published_at": "2030-05-01",
+      "consulted_at": "2026-11-24",
+      "excerpt": "Simulatiebron zonder betaalde AI-run.",
+      "source_kind": "monthly_simulation",
+      "created_at": "2026-11-24T12:02:36.801235+01:00",
+      "fetch_status": "",
+      "content_fetched": 0,
+      "fetched_at": null,
+      "supported_finding": "",
+      "certainty": "",
+      "limitations": "",
+      "historical_ok": null,
+      "meta_json": "{}"
+    },
+    {
+      "id": 50,
+      "report_id": 48,
+      "title": "LinkedIn & vakmedia kanaaltrends (simulatie)",
+      "url": "https://business.linkedin.com",
+      "published_at": "2030-05-01",
+      "consulted_at": "2026-11-24",
+      "excerpt": "Simulatiebron zonder betaalde AI-run.",
+      "source_kind": "monthly_simulation",
+      "created_at": "2026-11-24T12:02:36.801235+01:00",
+      "fetch_status": "",
+      "content_fetched": 0,
+      "fetched_at": null,
+      "supported_finding": "",
+      "certainty": "",
+      "limitations": "",
+      "historical_ok": null,
+      "meta_json": "{}"
     }
   ],
   "client_report_reviews": [],
@@ -17872,13 +17979,33 @@
       "paid_ai_called": 0,
       "caught_up": 1,
       "trigger_source": "p28_live_wake_catchup",
+      "attempt_count": 2,
+      "status": "completed",
+      "claim_token": "",
+      "claim_expires_at": "",
+      "detail": "Herstart/retry opgevangen: bestaand rapport #47 behouden (geen duplicaat).",
+      "created_at": "2030-01-02T07:05:00+01:00",
+      "updated_at": "2030-01-02T08:00:00+01:00"
+    },
+    {
+      "id": 3,
+      "period_year": 2030,
+      "period_month": 5,
+      "run_scope": "simulation",
+      "timezone": "Europe/Amsterdam",
+      "scheduled_for": "2030-05-01",
+      "report_id": 48,
+      "mode": "simulation_no_paid_ai",
+      "paid_ai_called": 0,
+      "caught_up": 0,
+      "trigger_source": "github_actions",
       "attempt_count": 1,
       "status": "completed",
       "claim_token": "",
       "claim_expires_at": "",
-      "detail": "Gemiste 1e-van-de-maand run ingehaald: algemeen trendrapport #47 voor januari 2030 aangemaakt en bewaard (simulatie zonder betaalde AI-run).",
-      "created_at": "2030-01-02T07:05:00+01:00",
-      "updated_at": "2030-01-02T07:05:00+01:00"
+      "detail": "Algemeen trendrapport #48 voor mei 2030 aangemaakt en bewaard (simulatie zonder betaalde AI-run).",
+      "created_at": "2030-05-03T07:00:00+02:00",
+      "updated_at": "2030-05-03T07:00:00+02:00"
     }
   ],
   "monthly_trend_planner_settings": {
@@ -17886,11 +18013,11 @@
     "production_enabled": 1,
     "catchup_enabled": 1,
     "active_from": "2026-12-01",
-    "last_external_trigger_at": "2030-01-02T07:05:00+01:00",
+    "last_external_trigger_at": "2030-05-03T07:00:00+02:00",
     "last_external_trigger_mode": "simulation",
-    "last_external_trigger_source": "p28_live_wake_catchup",
-    "last_external_trigger_result": "caught_up_after_1st",
-    "updated_at": "2030-01-02T07:05:00+01:00"
+    "last_external_trigger_source": "github_actions",
+    "last_external_trigger_result": "created",
+    "updated_at": "2030-05-03T07:00:00+02:00"
   },
   "activity_events": [
     {
@@ -19536,6 +19663,26 @@
       "source_ref": "import",
       "is_error": 0,
       "created_at": "2026-11-24T11:01:15.013641+00:00"
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-24T12:02:36.801235+01:00",
+      "activity_type": "ai",
+      "status": "mock_completed",
+      "title": "AI · gemini-3.5-flash-lite · maaike-rapporten-v2.2",
+      "details": "Monthly auto simulation report id=48; paid_ai_called=False.",
+      "source_ref": "ai_usage_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-24T12:02:36.801235+01:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (trend): Algemeen trendrapport – mei 2030 · MOCK",
+      "details": "",
+      "source_ref": "client_reports",
+      "is_error": 0
     },
     {
       "client_id": 1,
