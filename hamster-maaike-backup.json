@@ -1,7 +1,7 @@
 {
   "format": "maaike-dashboard-backup",
   "version": 1,
-  "exported_at": "2026-11-24T10:12:50.596253+00:00",
+  "exported_at": "2026-11-24T11:01:53.019571+00:00",
   "secrets_excluded": true,
   "secret_tables_omitted": [
     "client_meta_secrets"
@@ -24,7 +24,7 @@
     "assessments": 0,
     "reports": 46,
     "report_sources": 46,
-    "activity_events": 137,
+    "activity_events": 320,
     "logs_rows": 352,
     "prompt_settings": 0,
     "figma_files": 1,
@@ -37,8 +37,8 @@
     {
       "id": 1,
       "name": "Red Rock",
-      "created_at": "2026-11-24T10:03:37.583518+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "created_at": "2026-11-24T11:01:08.388724+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "meta_status": "connected",
       "meta_status_detail": null,
       "meta_page_id": null,
@@ -60,7 +60,7 @@
       "id": 2,
       "name": "BBQube",
       "created_at": "2026-11-23T14:37:18.216199+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "meta_status": "connected",
       "meta_status_detail": null,
       "meta_page_id": "110673018720399",
@@ -89,7 +89,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 2,
@@ -100,7 +100,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 3,
@@ -111,7 +111,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 4,
@@ -122,7 +122,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 5,
@@ -133,7 +133,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 6,
@@ -144,7 +144,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 7,
@@ -155,7 +155,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 8,
@@ -166,7 +166,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 9,
@@ -177,7 +177,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 10,
@@ -188,7 +188,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 11,
@@ -199,7 +199,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 12,
@@ -210,7 +210,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 13,
@@ -221,7 +221,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 14,
@@ -232,7 +232,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 15,
@@ -243,7 +243,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 16,
@@ -254,7 +254,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 17,
@@ -265,7 +265,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 18,
@@ -276,7 +276,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 19,
@@ -287,7 +287,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 20,
@@ -298,7 +298,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 21,
@@ -309,7 +309,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 22,
@@ -320,7 +320,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 23,
@@ -331,7 +331,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 24,
@@ -342,7 +342,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 25,
@@ -353,7 +353,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 26,
@@ -364,7 +364,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 27,
@@ -375,7 +375,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 28,
@@ -386,7 +386,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 29,
@@ -397,7 +397,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 30,
@@ -408,7 +408,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.118734+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 31,
@@ -419,7 +419,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-10-30T13:02:02.124565+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 32,
@@ -430,7 +430,7 @@
       "status": null,
       "usage_count": null,
       "created_at": "2026-11-09T14:04:56.067294+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     }
   ],
   "content_pillars": [
@@ -440,8 +440,7 @@
       "name": "Cases & Resultaten",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.119749+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 2,
@@ -449,8 +448,7 @@
       "name": "Strategie & Expertise",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.119749+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 3,
@@ -458,8 +456,7 @@
       "name": "Lancering",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.120750+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 4,
@@ -467,8 +464,7 @@
       "name": "Branche & Trends",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.120750+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 5,
@@ -476,8 +472,7 @@
       "name": "BTS",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.122031+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 6,
@@ -485,8 +480,7 @@
       "name": "Vacature",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.125565+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 7,
@@ -494,8 +488,7 @@
       "name": "nvt.",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.126564+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     }
   ],
   "content_hooks": [
@@ -505,8 +498,7 @@
       "name": "10 social media tips die nu werken",
       "explanation": "Geimporteerde hook; uitleg bijgewerkt in legenda.",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 2,
@@ -514,8 +506,7 @@
       "name": "4000+ inschrijvingen. 8000+ websitebezoekers",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 3,
@@ -523,8 +514,7 @@
       "name": "Alleen een naam. Geen merk. Geen website.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 4,
@@ -532,8 +522,7 @@
       "name": "Currently working on...",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 5,
@@ -541,8 +530,7 @@
       "name": "De woonbranche vraagt om een andere marketingaanpak dan een standaard plan",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 6,
@@ -550,8 +538,7 @@
       "name": "Dit betekent samenwerken met Red Rock",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 7,
@@ -559,8 +546,7 @@
       "name": "Dit is Jet haar checklist voor een goede social media campagne. Laatste slide: Het resultaat? Meer aanvragen van de juiste klanten.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 8,
@@ -568,8 +554,7 @@
       "name": "Dit zijn de marketingfouten die wij direct zien",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 9,
@@ -577,8 +562,7 @@
       "name": "een strategie die converteert",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 10,
@@ -586,8 +570,7 @@
       "name": "Een week achter de schermen bij een online agency",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 11,
@@ -595,8 +578,7 @@
       "name": "Highlights van juli",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 12,
@@ -604,8 +586,7 @@
       "name": "Hoe wij met een doordachte social media strategie hebben gezorgd voor meer zichtbaarheid.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 13,
@@ -613,8 +594,7 @@
       "name": "Kom jij ons creatieve team versterken?",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 14,
@@ -622,8 +602,7 @@
       "name": "Maaike over de ontwikkelingen in de branche wat betreft AI",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 15,
@@ -631,8 +610,7 @@
       "name": "Monique legt je ui twaarom je juist nu zichtbaar moet zijn",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 16,
@@ -640,8 +618,7 @@
       "name": "NIet iedereen zal het met ons een zijn maar, Ai kan een merketing bureau echt niet vervangen.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 17,
@@ -649,8 +626,7 @@
       "name": "nvt",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 18,
@@ -658,8 +634,7 @@
       "name": "nvt.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 19,
@@ -667,8 +642,7 @@
       "name": "Outdoorbranche opgelet. Dit is wat de Nederlandse zoekdata zegt over jouw klant",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 20,
@@ -676,8 +650,7 @@
       "name": "Post gezien, aanvragen blijven uit",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 21,
@@ -685,8 +658,7 @@
       "name": "Red Rock Agency x Design Post Amsterdam: samen bouwen aan meer online zichtbaarheid voor interieurprofessionals",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 22,
@@ -694,8 +666,7 @@
       "name": "Vacature social visual creator",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 23,
@@ -703,8 +674,7 @@
       "name": "Van een groot bereik naar uitverkocht event",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 24,
@@ -712,8 +682,7 @@
       "name": "Van merkgevoel naar een sterk merkfundament",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 25,
@@ -721,8 +690,7 @@
       "name": "Van product naar online merk: zo maak je je verhaal herkenbaar, relevant en onderscheidend in de concurrerende markt",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 26,
@@ -730,8 +698,7 @@
       "name": "Vandaag bouwen we niet aan merken, maar aan ons team",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 27,
@@ -739,8 +706,7 @@
       "name": "Verkoop jij als vavstgoedbedrijf nog onvoldoende woningen?",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 28,
@@ -748,8 +714,7 @@
       "name": "Video production by Red Rock Agency",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 29,
@@ -757,8 +722,7 @@
       "name": "We creeren merken voor anderen. Maar ons eigen merk? Dat was een ander verhaal",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 30,
@@ -766,8 +730,7 @@
       "name": "We praten niet alleen over jouw branche, we zitten er middenin",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 31,
@@ -775,8 +738,7 @@
       "name": "Wij zijn geen standaard marketing bureau",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     },
     {
       "id": 32,
@@ -784,8 +746,7 @@
       "name": "Zo ziet Selah haar week als social expert eruit.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
-      "example_url": ""
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     }
   ],
   "strategies": [
@@ -796,7 +757,7 @@
       "strategy_fields_json": "{\"kanaalregels\": \"Instagram: scherpe eerste zin, wij-vorm. LinkedIn Red Rock zakelijk: visie/case met bewijs. LinkedIn Selah en Monique: ik-vorm, persoonlijker. (bron: Red-rock-agency.docx)\", \"maandstrategie_december_2026\": \"Klant: Red Rock Agency\\nSocial media pakket: nvt\\nAantal credits per maand: nvt\\nContentpijlers: https://www.canva.com/design/DAHDJ6X9OC8/sWWDjdR9u_jJaYsIlAtdvw/edit\\nAnalyse vorige planning:\\nMaand: 21 sep t/m 20 okt\\nWelke posts / content pijlers presteerden significant beter dan vorige maand?: Vacature presteerde het sterkst: de vacaturereel (7-10, collega zingt de vacature) werd vaak doorgestuurd, hield de kijker lang vast en leverde nieuwe volgers op. Op LinkedIn gaf dezelfde vacature met sollicitatieroute in de post duidelijk meer uitgaande klikken dan de vacature van juli.\\nWelke posts / content pijlers presteerden significant slechter dan vorige maand?: Strategie & Expertise bleef achter: C13 (carrousel van video's, per video één collega) over AI kreeg weinig interactie buiten het eigen team. Er ging na 7-10 niets meer live op Instagram, terwijl er voor oktober acht reels gepland stonden (o.a. Meesters in de tuin, Beurs Eigen Huis, Nidum).\\nWelke formats, hooks, onderwerpen of timing zorgden voor deze resultaten?: Een persoonlijke, onverwachte opening (collega in beeld, humor, ondertiteling) en een concrete vervolgstap zorgden voor de beste resultaten. Content waarin de belofte alleen in de caption staat (AI-carrousel, 'Currently working on') gaf weinig reden om te swipen of te reageren; echt klantwerk hield kijkers wel vast tot de laatste slide.\\nWelke succesvolle formats gaan we herhalen?: Herhaal de vacaturereel als format met humor en collega in beeld, LinkedIn-posts met de vervolgstap in de post zelf, en 'Currently working on' als maandelijkse carrousel met echt klantwerk. R07 (eventreel met medewerker op locatie) en R10 (casevideo met medewerkerduiding) blijven de basis.\\nWelke formats / content leveren geen kwaliteit op en laten we achterwege?: Laat carrousels achterwege waarin slide 1 een beeld zonder tekst is en de belofte alleen in de caption staat (C13 AI-carrousel, slide 1 van 'Currently working on'). C07 (klantresultaat met medewerker op slide 1) en C09 (samenwerken met Red Rock) niet meer inzetten: beide herhaaldelijk zwak.\\nWelke nieuwe ideeën gaan we gecontroleerd testen?: Test het vacature-humorformat (collega in beeld, ondertiteling) ook voor expertise: een collega die in 15 seconden één klantvraag beantwoordt. Test 'Currently working on' met de projectvraag als tekst op elke slide, en plaats de geplande eventreels (R07) binnen een week na het event.\\nBijzonderheden vanuit klant:\\nMaand: 21 sep t/m 20 okt\\nWat zijn wensen / eisen die vanuit de klant meegenomen moeten worden?: Currently working on, marketing trends 2026 \\nRed Rock recap 2026, ook voor Monique LinkedIn goede post !!!\\nSierlijke Dames - bouwhekdoeken VET concept. Extra case: Zolderidee. \\nGoede introducerende post: wij zijn red rock, wat doen wij en hoe is het om met ons samen te werken. (om te pinnen)\\nVoorstel credit verdeling:\\nMaand: December 2026\\nPlatform: Content soort\\nTotaal aantal credits:\", \"website_contact\": \"Heiberg 10, 5504PB Veldhoven; info@redrockagency.nl; 085 070 94 19 (bron: https://redrockagency.nl/contact/)\", \"feedback_tov\": \"Feedback instagram en LinkedIn\\nVanuit Red Rock persoonlijk, wij hebben een visie op iets, waar het ook over gaat, wij zijn aan het woord\\nBeginnen met een pakkende eerste zin die direct de aandacht trekt van onze doelgroep: klanten in de woonbranche\\nMaximaal 120 woorden\\nWe maken een statement en die onderbouwen we met bewijslast en daarna het resultaat en als laatste CTA naar Red Rock, je versterkt wat je hebt gezegd door te zeggen zo doen we dat bij Red Rock.\\nNiet te formeel, niet te veel vakjargon\\nCentraal staat wat we willen overbrengen in visuals en tekst \\\"waarom zou je met Red Rock willen samenwerken\\\", niet \\\"wij zijn Red Rock en wij zijn echt branche expert\\\"  dat moet namelijk ondergeschikt zijn aan het resultaat dat we boeken voor klanten.\\nExpertstatus moet echt vooraan staan\\nWij kennen niet alleen de branche we zitten er midden in = standaard regel die heel vaak terugkomt. Graag origineler zijn.\\nHet moet indirect duidelijk worden dat we voor deze branche werken, dus zonder het letterlijk te benoemen.\\nTekst 1:\\n\\nEen sterk product is nog geen sterk merk.\\n\\nLAPIDE had alles in huis om internationaal indruk te maken: premium natuursteen, uitgesproken kwaliteit en internationale potentie. Maar om die positie ook als merk te claimen, moest het totaalplaatje kloppen.\\n\\nVan strategie en branding tot website en socials: we brachten alles samen in één herkenbare, hoogwaardige merkbeleving.\\n\\nHet resultaat? Een merk dat niet alleen premium natuursteen biedt, maar premium voelt in ieder contactmoment.\\n\\nZo bouwen we bij Red Rock merken die klaar zijn om grenzen over te gaan.\\n\\nBenieuwd wat er gebeurt als we met dezelfde blik naar jouw merk kijken? We denken graag met je mee.\\n\\nTekst 2:\\n\\nVoor Bas Plus begonnen we met enkel een naam. Geen merkidentiteit, geen website, maar wel de ambitie om iets onderscheidends neer te zetten.\\n\\nSamen brachten we eerst scherpte aan. Met brainstorms, overleg en een interactieve sessie onderzoeken we waar het merk voor staat en wat het anders maakt. Vanuit die basis ontstaat het merkconcept en krijgt het stap voor stap een eigen gezicht.\\n\\nCeline, Art Director bij Red Rock, laat zien hoe strategie en creativiteit daarin samenkomen.\\n\\nHet resultaat? Een merk dat niet alleen herkenbaar is, maar ook klaar is om mee te groeien.\\n\\nTekst 3:\\n\\nVoor je klant loopt het buitenseizoen af. Voor jou als outdoorbedrijf begint het volgende seizoen nú al.\\n\\nTerwijl de loungesets langzaam naar binnen gaan, begint je doelgroep alweer vooruit te kijken.\\n\\nInspiratie verzamelen. Merken ontdekken. Vergelijken. Dromen over hoe die tuin er volgend seizoen uit moet zien.\\n\\nEn precies daarom wachten wij met outdoormerken niet tot het voorjaar om zichtbaar te worden.\\n\\nWe bouwen al vóór het seizoen aan zichtbaarheid, herkenning en merkvoorkeur. Zodat je niet pas in beeld komt wanneer de vraag ontstaat, maar al wanneer de eerste plannen worden gemaakt.\\n\\nTerwijl buiten het seizoen afloopt, zijn wij online dus al bezig met het volgende buitenseizoen.\\n\\nOok vóór het seizoen bouwen aan je zichtbaarheid? Let’s talk!\\n\\nTekst 4:\\nInstagram, LinkedIn, Pinterest… Waar moet je als woonbedrijf je tijd en budget in steken?\\n\\nVolgens Monique is daar geen standaardantwoord op: “de juiste kanaalkeuze begint bij je doelgroep, je doelstellingen én wat je met social wilt bereiken.”\\n\\nDus niet: waar moeten we posten?\\n\\nMaar: op welk(e) platform(en) kunnen we als merk het meeste verschil maken?\\n\\nWeten welke kanalen voor jouw merk écht relevant zijn? Neem contact op via de link in bio.\\nFeedback Linkedin Selah en Monique\\nNog meer persoonlijkheid.\\nRecente actualiteiten delen, bijvoorbeeld klantcases of ontwikkelingen in de markt\\nhttps://www.linkedin.com/in/anke-de-jong/\\n\\nhttps://www.linkedin.com/in/tessscholten/\\nTekst 1:\\n\\nEen sterk product is nog geen sterk merk.\\n\\nLAPIDE had alles in huis om internationaal indruk te maken: premium natuursteen, uitgesproken kwaliteit en internationale potentie. Maar om die positie ook als merk te claimen, moest het totaalplaatje kloppen.\\n\\nVan strategie en branding tot website en socials: we brachten alles samen in één herkenbare, hoogwaardige merkbeleving.\\n\\nHet resultaat? Een merk dat niet alleen premium natuursteen biedt, maar premium voelt in ieder contactmoment.\\n\\nZo bouwen we bij Red Rock merken die klaar zijn om grenzen over te gaan.\\n\\nBenieuwd wat er gebeurt als we met dezelfde blik naar jouw merk kijken? We denken graag met je mee.\\n\\nTekst 2:\\n\\nVoor Bas Plus begonnen we met enkel een naam. Geen merkidentiteit, geen website, maar wel de ambitie om iets onderscheidends neer te zetten.\\n\\nSamen brachten we eerst scherpte aan. Met brainstorms, overleg en een interactieve sessie onderzoeken we waar het merk voor staat en wat het anders maakt. Vanuit die basis ontstaat het merkconcept en krijgt het stap voor stap een eigen gezicht.\\n\\nCeline, Art Director bij Red Rock, laat zien hoe strategie en creativiteit daarin samenkomen.\\n\\nHet resultaat? Een merk dat niet alleen herkenbaar is, maar ook klaar is om mee te groeien.\\n\\nTekst 3:\\n\\nVoor je klant loopt het buitenseizoen af. Voor jou als outdoorbedrijf begint het volgende seizoen nú al.\\n\\nTerwijl de loungesets langzaam naar binnen gaan, begint je doelgroep alweer vooruit te kijken.\\n\\nInspiratie verzamelen. Merken ontdekken. Vergelijken. Dromen over hoe die tuin er volgend seizoen uit moet zien.\\n\\nEn precies daarom wachten wij met outdoormerken niet tot het voorjaar om zichtbaar te worden.\\n\\nWe bouwen al vóór het seizoen aan zichtbaarheid, herkenning en merkvoorkeur. Zodat je niet pas in beeld komt wanneer de vraag ontstaat, maar al wanneer de eerste plannen worden gemaakt.\\n\\nTerwijl buiten het seizoen afloopt, zijn wij online dus al bezig met het volgende buitenseizoen.\\n\\nOok vóór het seizoen bouwen aan je zichtbaarheid? Let’s talk!\\n\\nTekst 4:\\nInstagram, LinkedIn, Pinterest… Waar moet je als woonbedrijf je tijd en budget in steken?\\n\\nVolgens Monique is daar geen standaardantwoord op: “de juiste kanaalkeuze begint bij je doelgroep, je doelstellingen én wat je met social wilt bereiken.”\\n\\nDus niet: waar moeten we posten?\\n\\nMaar: op welk(e) platform(en) kunnen we als merk het meeste verschil maken?\\n\\nWeten welke kanalen voor jouw merk écht relevant zijn? Neem contact op via de link in bio.\\n[3:25 PM]LinkedIn selah en monique voorbeelden:\\n\\nSeptember alweer. Tijd om even terug te scrollen…\\n\\nWant rustig aan doen? Dat zat er dit jaar niet echt in. We hebben allesbehalve stilgezeten.\\n\\nWe mochten meerdere lanceringen, events en showroomopeningen van klanten meemaken. En hoe vaak we dat ook doen, ik blijf dat moment bijzonder vinden. Alles waar je samen naartoe hebt gewerkt, komt ineens tot leven.\\nMaar er waren ook mijlpalen die ik aan het begin van het jaar niet had zien aankomen. Zoals de mails die ineens in mijn inbox verschenen van internationale merken die ik zelf al járen volg en bewonder. Met de vraag of ze met óns kunnen samenwerken. Ja, dat blijft toch wel even een momentje.\\n\\nEn terwijl er aan de voorkant veel gebeurt, zitten we achter de schermen ook niet stil. We werken aan niet één, maar twee nieuwe concepten. Kleine teaser: we gaan onze marketingkennis nog breder inzetten… Stay tuned :wink:\\nEn het mooie? We hebben nog een paar maanden te gaan. Genoeg om naar uit te kijken.\\n\\nReady voor de rest van 2026!\\n\\n\\n\\nTekst 2:\\n\\nAls je denkt dat social media- en brandmarketing vooral achter een laptop gebeurt, dan heb je het mis.\\n\\nSommige inzichten vind je niet in een briefing, dashboard of contentplanning. Die vind je in gesprekken met de mensen voor wie je content maakt.\\n\\nDe afgelopen maanden stond ik op de Dôme Deco Design Days, ging ik met Monique Jansen naar het event van The Art of Living en was ik bij de netwerkborrel van De Interieur Club in DesignersHouse in Oss.\\n\\nNiet alleen voor de mooie interieurs, maar vooral om te horen wat er speelt in de woonbranche:\\n• Waar lopen merken op vast?\\n• Welke vragen blijven terugkomen?\\n• Waar zoekt hun doelgroep echt naar?\\n\\nVoor mij begint een goede social strategie daar: in de praktijk.\\n\\nDoor met merken, makers en doelgroepen te praten. Door te luisteren naar de vragen die steeds terugkomen. En door aannames te toetsen voordat je ze vertaalt naar content.\\n\\nMet de opkomst van AI hebben we diezelfde scherpte ook intern nodig.\\n\\nDaarom organiseerde ik Red Rock Insights: een dag waarop we met het team van Red Rock Agency niet voor onze klanten werkten, maar aan onze eigen manier van werken.\\n\\nWant AI verandert ons vak snel.\\n\\nContent maken wordt makkelijker.\\nScherp denken wordt belangrijker.\\n\\nEn juist daarin zit voor mij de uitdaging. Niet sneller content maken, maar scherper bepalen wat een merk moet vertellen, aan wie, en waarom dat ertoe doet.\\n\\nTekst 3: Mijn marketingkennis uit de woonbranche delen met de mensen die deze branche maken? Daar zeg ik natuurlijk geen nee tegen.\\n\\nDaarom slaan Red Rock Agency en Design Post Amsterdam de handen ineen voor een speciale editie van de DPA Academy.\\n\\nDagelijks werk ik met woonmerken aan hun strategie, positionering en online zichtbaarheid. En steeds zie ik hetzelfde terug:\\n\\nPrachtige projecten. Sterke verhalen. Ontzettend veel kennis.\\n\\nMaar hoe vertel je dat verhaal online? Hoe zorg je ervoor dat de juiste mensen je vinden en vertrouwen krijgen in jouw merk?\\n\\nVoor veel ondernemers blijft dat een uitdaging.\\n\\nDaarom sta ik op 21 augustus op het podium bij Design Post Amsterdam om een workshop te geven over social media voor interieurprofessionals.\\n\\nGeen algemene tips die je overal al hebt gehoord. Wel: hoe wij dit aanpakken voor onze klanten, hoe je concreet resultaat kunt halen uit verschillende kanalen en hoe je jouw merk kan vertalen naar tastbare social media content.\\n\\nIk kijk er naar uit om mijn kennis te delen met ondernemers die dagelijks bezig zijn met het creëren van de mooiste interieurprojecten.\\n\\nBen je interieurprofessional en wil je erbij zijn? Schrijf je dan in via: https://lnkd.in/d7VjA-bk\\n\\nLet op: er zijn nog maar een beperkt aantal plekken beschikbaar, dus wees er snel bij.\\n\\n:round_pushpin: Design Post Amsterdam\\n:date: 21 augustus\\n\\nTekst 4:\\nToen we begonnen aan Sierlijke Dames, 139 nieuwbouwappartementen bij Strijp-S in Eindhoven, was er nog geen gebouw om doorheen te lopen. Alleen bouwtekeningen, plannen en een duidelijke ambitie.\\n\\nAan ons de opdracht om daar een marketingconcept van te maken die het project tastbaar, herkenbaar en aantrekkelijk maakte voor zowel een internationale als lokale doelgroep.\\n\\nHoe geef je iets karakter dat nog moet worden gebouwd?\\n\\nWe vertrokken vanuit een sierlijke, elegante en verfijnde branding. Maar om mensen zich écht te laten herkennen in het project, moest de positionering scherper. Dus gingen we opnieuw naar de tekentafel.\\n\\nHet echte kantelpunt kwam daarna. We brachten het merk tot leven in alles: social media, campagnes, website en offline promotie. Alles moest voelen als één herkenbaar project.\\n\\nHet resultaat: 4000+ inschrijvingen en 8000+ websitebezoekers in één maand.\\n\\nDit project liet zien dat iets wat nog niet fysiek bestaat, wél al kan voelen als een plek waar mensen zich thuis voelen.\", \"excel_month_contexts\": [{\"sheet_name\": \"April 2026\", \"client_label\": \"Red Rock Agency\", \"planning_year\": 2026, \"planning_month\": 4, \"analysis_year\": 2026, \"analysis_month\": 2, \"analysis_month_label\": \"Februari\", \"bijzonderheden_month_label\": \"April\", \"planning_credit_month_label\": \"April\", \"analyse_vorige_planning\": \"Maand\\nFebruari\\nWelke posts / content pijlers presteerden significant beter dan vorige maand?\\nWelke posts / content pijlers presteerden significant slechter dan vorige maand?\\nWelke formats, hooks, onderwerpen of timing zorgden voor deze resultaten?\\nWelke succesvolle formats gaan we herhalen?\\nWelke formats / content leveren geen kwaliteit op en laten we achterwege?\\nWelke nieuwe ideeën gaan we gecontroleerd testen?\", \"bijzonderheden\": \"Maand\\nApril\\nWat zijn wensen / eisen die vanuit de klant meegenomen moeten worden?\\nn.v.t.\", \"stories\": [], \"has_analyse\": true, \"has_bijzonderheden\": true, \"period_link_source\": \"excel_content_maand_cel\"}, {\"sheet_name\": \"Mei 2026\", \"client_label\": \"Red Rock Agency\", \"planning_year\": 2026, \"planning_month\": 5, \"analysis_year\": 2026, \"analysis_month\": 3, \"analysis_month_label\": \"Maart\", \"bijzonderheden_month_label\": \"Mei\", \"planning_credit_month_label\": \"Mei\", \"analyse_vorige_planning\": \"Maand\\nMaart\\nWelke posts / content pijlers presteerden significant beter dan vorige maand?\\nnvt. Allereerst geplaatste posts hebben veel weergaven en ook niet-volgers bereikt, maar toen stonden ook campagnes rondom vacatures aan.\\nWelke posts / content pijlers presteerden significant slechter dan vorige maand?\\nStrategie en expertise + Cases en resultaten presteren over het algemeen wat minder. Posts met de minste weergaven / likes\\nWelke formats, hooks, onderwerpen of timing zorgden voor deze resultaten?\\nnvt. Juist moeten we meer context rondom posts creëren. What's in it voor bedrijven in die woon- en hospitalitybranche om met ons te werken?\\nWelke succesvolle formats gaan we herhalen?\\nBijdrager-reels / carrousels met klanten.\\nWelke formats / content leveren geen kwaliteit op en laten we achterwege?\\nOp zichzelf staande posts, posts zonder context.\\nWelke nieuwe ideeën gaan we gecontroleerd testen?\", \"bijzonderheden\": \"Maand\\nMei\\nWat zijn wensen / eisen die vanuit de klant meegenomen moeten worden?\\nn.v.t.\", \"stories\": [{\"text\": \"Story-telling, problem-solving content.\"}], \"has_analyse\": true, \"has_bijzonderheden\": true, \"period_link_source\": \"excel_content_maand_cel\"}, {\"sheet_name\": \"Juni 2026\", \"client_label\": \"Red Rock Agency\", \"planning_year\": 2026, \"planning_month\": 6, \"analysis_year\": 2026, \"analysis_month\": 6, \"analysis_month_label\": \"Juni\", \"bijzonderheden_month_label\": \"Juni\", \"planning_credit_month_label\": \"Juni\", \"analyse_vorige_planning\": \"Maand\\nJuni\\nWelke posts / content pijlers presteerden significant beter dan vorige maand?\\nWelke posts / content pijlers presteerden significant slechter dan vorige maand?\\nWelke formats, hooks, onderwerpen of timing zorgden voor deze resultaten?\\nWelke succesvolle formats gaan we herhalen?\\nWelke formats / content leveren geen kwaliteit op en laten we achterwege?\\nWelke nieuwe ideeën gaan we gecontroleerd testen?\", \"bijzonderheden\": \"Maand\\nJuni\\nWat zijn wensen / eisen die vanuit de klant meegenomen moeten worden?\\nn.v.t.\", \"stories\": [{\"text\": \"Combinatie van bts RRO en eindresultaat van SDA. Mijlpaal dat woningen nu in de verkoop staan moet het eindresultaat zijn. Moet dus echt seen story-line in de reel zitten.\"}, {\"text\": \"Story C3\"}, {\"text\": \"Story D2\"}], \"has_analyse\": true, \"has_bijzonderheden\": true, \"period_link_source\": \"excel_content_maand_cel\"}, {\"sheet_name\": \"Juli 2026\", \"client_label\": \"Red Rock Agency\", \"planning_year\": 2026, \"planning_month\": 7, \"analysis_year\": 2026, \"analysis_month\": 3, \"analysis_month_label\": \"Maart\", \"bijzonderheden_month_label\": \"Juli\", \"planning_credit_month_label\": \"Juli\", \"analyse_vorige_planning\": \"Maand\\nMaart\\nWelke posts / content pijlers presteerden significant beter dan vorige maand?\\nIn mei presteren vooral reels met bewijs of Red Rock-duiding beter. Dit sluit aan op april, waar reels met social tips/casecontext ook beter scoorden dan losse carrousels.\\nWelke posts / content pijlers presteerden significant slechter dan vorige maand?\\nStrategie & Expertise-carrousels vielen tegen: veel posts bleven hangen op alleen likes, zonder comments, shares of saves. Vooral de AI-carrousel en eventcase maakten het bewijs te laat zichtbaar.\\nWelke formats, hooks, onderwerpen of timing zorgden voor deze resultaten?\\nReels werken wanneer de eerste seconden meteen iets concreets tonen: BTS, casebewijs, eindresultaat of Red Rock-mening. Carrousels haken af wanneer slide 1 alleen overleg, laptop, kantoorbeeld of algemene strategietekst laat zien, dan snapt de kijker te laat wat Red Rock oplost.\\nWelke succesvolle formats gaan we herhalen?\\nKorte reels waarin je direct ziet wat Red Rock doet en wat het oplevert: trendduiding, casebewijs, BTS + eindresultaat. Vooral de combinatie van persoonlijk beeld en concrete uitkomst blijven gebruiken.\\nWelke formats / content leveren geen kwaliteit op en laten we achterwege?\\nGeen carrousels meer openen met alleen kantoorbeeld, overlegbeeld of iemand achter een laptop. Die beelden mogen later in de post, maar niet als eerste slide zonder bewijs of resultaat.\\nWelke nieuwe ideeën gaan we gecontroleerd testen?\\nCase-carrousel openen met resultaat op slide 1, bijvoorbeeld Uitverkocht door Meta-campagnes, en daarna pas aanpak/BTS. Ook AI-content testen met beeldvergelijking: AI-output vs. Red Rock-strategie.\", \"bijzonderheden\": \"Maand\\nJuli\\nWat zijn wensen / eisen die vanuit de klant meegenomen moeten worden?\\nhalve planning, rest is doorgeschoven\\n\\nDome Deco zsm\", \"stories\": [], \"has_analyse\": true, \"has_bijzonderheden\": true, \"period_link_source\": \"excel_content_maand_cel\"}, {\"sheet_name\": \"Augustus 2026\", \"client_label\": \"Red Rock Agency\", \"planning_year\": 2026, \"planning_month\": 8, \"analysis_year\": 2026, \"analysis_month\": 6, \"analysis_month_label\": \"Juni\", \"bijzonderheden_month_label\": \"Juni\", \"planning_credit_month_label\": \"Augustus\", \"analyse_vorige_planning\": \"Maand\\nJuni\\nWelke posts / content pijlers presteerden significant beter dan vorige maand?\\nReels met snelle RRO-duiding, persoonlijkheid of casebewijs presteerden beter. Vooral Branche & Trends en Strategie & Expertise werken wanneer de eerste seconden meteen een mening, resultaat of herkenbaar probleem tonen.\\nWelke posts / content pijlers presteerden significant slechter dan vorige maand?\\nStrategie & Expertise-carrousels vielen tegen wanneer het bewijs te laat kwam. Een gezicht of kantoorbeeld op slide 1 is niet genoeg als het resultaat, pijnpunt of RRO-oplossing pas later duidelijk wordt.\\nWelke formats, hooks, onderwerpen of timing zorgden voor deze resultaten?\\nReels werken door tempo, persoon in beeld en directe context. Carrousels haken af wanneer slide 1 geen concreet probleem, resultaat of voorbeeld laat zien. Collabs geven bereik, maar RRO moet eerder herkenbaar zijn als maker.\\nWelke succesvolle formats gaan we herhalen?\\nKorte expert- en case-reels: medewerker of RRO-perspectief in de eerste seconden, daarna direct bewijs uit klantcase, trend of resultaat. BTS alleen herhalen als er een concrete les of payoff aan hangt.\\nWelke formats / content leveren geen kwaliteit op en laten we achterwege?\\nGeen carrousels meer starten met alleen gezicht, laptop-, overleg- of sfeerbeeld zonder duidelijke payoff. Ook losse statische posts met algemene marketingclaims werken onvoldoende zonder concreet voorbeeld of bewijs.\\nWelke nieuwe ideeën gaan we gecontroleerd testen?\\nTest carrousels met resultaat of pijnpunt op slide 1. Test expertreels met een scherpe stelling van een medewerker. Test collab-reels waarin direct duidelijk is wat RRO maakte of strategisch toevoegde.\", \"bijzonderheden\": \"Maand\\nJuni\\nWat zijn wensen / eisen die vanuit de klant meegenomen moeten worden?\\nn.v.t.\", \"stories\": [], \"has_analyse\": true, \"has_bijzonderheden\": true, \"period_link_source\": \"excel_content_maand_cel\"}, {\"sheet_name\": \"September 2026\", \"client_label\": \"Red Rock Agency\", \"planning_year\": 2026, \"planning_month\": 9, \"analysis_year\": 2026, \"analysis_month\": 7, \"analysis_month_label\": \"Juli\", \"bijzonderheden_month_label\": \"Juli\", \"planning_credit_month_label\": \"September\", \"analyse_vorige_planning\": \"Maand\\nJuli\\nWelke posts / content pijlers presteerden significant beter dan vorige maand?\\nCases & Resultaten en BTS presteerden beter wanneer medewerker, klantcase en concreet bewijs samen zichtbaar waren. R10 (casevideo met medewerkerduiding, klantbeelden en ondertiteling), R12 (snelle BTS-reel met gezichten) en LCR01 (LinkedIn-casevideo) bevestigen dat video sterker werkt dan statische uitleg.\\nWelke posts / content pijlers presteerden significant slechter dan vorige maand?\\nC09 (algemene samenwerkingscarrousel) en LZC01 (LinkedIn-reviewcarrousel met mock-ups) vielen terug. Beide blijven te statisch of algemeen: samenwerking/review wordt benoemd, maar klantprobleem, resultaat of menselijk bewijs komt te laat of ontbreekt.\\nWelke formats, hooks, onderwerpen of timing zorgden voor deze resultaten?\\nR10 werkt door medewerker aan het woord, klantbeelden en ondertiteling. R12 werkt door snelle BTS en gezichten. Branche-reels werken wanneer RRO zichtbaar in de woonbranche staat. Carrousels zonder sterke slide-1 payoff blijven kwetsbaar.\\nWelke succesvolle formats gaan we herhalen?\\nHerhaal R10 en LCR01 als casevideo: resultaat of klantvraag in de eerste seconden, daarna medewerkerduiding en klantbeelden. Herhaal R12 als BTS-format alleen met korte expertisehaak en duidelijke payoff voor de klant.\\nWelke formats / content leveren geen kwaliteit op en laten we achterwege?\\nLaat C09 in algemene samenwerkingsvorm en LZC01 als losse reviewcarrousel achterwege. Reviews en samenwerking moeten voortaan gekoppeld worden aan casebewijs, medewerkerduiding of een herkenbare klantvraag.\\nWelke nieuwe ideeën gaan we gecontroleerd testen?\\nTest een review-video met klantquote + medewerkerduiding, een branche-observatie vanaf eventlocatie en een carrousel die opent met pijnpunt/resultaat in plaats van gezicht of mock-up.\", \"bijzonderheden\": \"Maand\\nJuli\\nWat zijn wensen / eisen die vanuit de klant meegenomen moeten worden?\\nn.v.t.\", \"stories\": [], \"has_analyse\": true, \"has_bijzonderheden\": true, \"period_link_source\": \"excel_content_maand_cel\"}, {\"sheet_name\": \"Oktober 2026\", \"client_label\": \"Red Rock Agency\", \"planning_year\": 2026, \"planning_month\": 10, \"analysis_year\": 2026, \"analysis_month\": 8, \"analysis_month_label\": \"Augustus\", \"bijzonderheden_month_label\": \"Augustus\", \"planning_credit_month_label\": \"Oktober\", \"analyse_vorige_planning\": \"Maand\\nAugustus\\nWelke posts / content pijlers presteerden significant beter dan vorige maand?\\nLinkedIn presteerde sterker wanneer de aanleiding concreet was: AI-duiding door Maaike en Design Post Amsterdam maakten doelgroep, thema en actie direct duidelijk. Op Instagram werkten vooral uitingen met een scherpe positionering of concreet klant-/productvoordeel, zoals de Lapide Bricks-post.\\nWelke posts / content pijlers presteerden significant slechter dan vorige maand?\\nDe zwakste uiting was R05 (beursreel met snelle edit) toegepast als brede strategiereel: het format is sterk bij events, maar de belofte \\\"van product naar online merk\\\" werd te laat bewezen. C05 (week-BTS) bleef gemiddeld omdat de recap vooral momentgericht was en te weinig klantles gaf.\\nWelke formats, hooks, onderwerpen of timing zorgden voor deze resultaten?\\nConcrete aanleiding, persoon in beeld en branchecontext zorgden voor de beste resultaten. LinkedIn werkte bij actuele expertduiding en eventpromotie; Instagram werkte wanneer slide 1 of de eerste seconden meteen een voordeel, probleem of RRO-standpunt lieten zien. Ontbrekende format-/hookdata bij twee Instagram-posts beperkt harde formatconclusies.\\nWelke succesvolle formats gaan we herhalen?\\nHerhaal LinkedIn-expertvideo over actuele branchethema’s, event-/partnerposts met duidelijke CTA en Instagram-uitingen met direct voordeel of resultaat op slide 1. Gebruik C05 (week-BTS) alleen nog als recap met drie concrete learnings of klantresultaten.\\nWelke formats / content leveren geen kwaliteit op en laten we achterwege?\\nLaat brede strategiereels zonder bewijs in de eerste seconden achterwege. Zet R05 (beursreel met snelle edit) niet in voor algemene positionering, maar alleen bij echte event- of beurscontext. Publiceer ook geen recap/checklist zonder duidelijke payoff op slide 1.\\nWelke nieuwe ideeën gaan we gecontroleerd testen?\\nTest in oktober drie richtingen: een LinkedIn-expertvideo met één actuele woonbranche-take-away, een Instagram-casecarrousel met resultaat op slide 1 en een korte positioneringsreel waarin Red Rock Agency één scherpe mening direct bewijst met klantbeeld of voorbeeld.\", \"bijzonderheden\": \"Maand\\nAugustus\\nWat zijn wensen / eisen die vanuit de klant meegenomen moeten worden?\\nn.v.t. Wel direct format, hook en contentpijler aanvullen bij nieuwe Instagram-posts, omdat twee sterke uitingen deze metadata nog missen.\", \"stories\": [], \"has_analyse\": true, \"has_bijzonderheden\": true, \"period_link_source\": \"excel_content_maand_cel\"}, {\"sheet_name\": \"November 2026\", \"client_label\": \"Red Rock Agency\", \"planning_year\": 2026, \"planning_month\": 11, \"analysis_year\": 2026, \"analysis_month\": 9, \"analysis_month_label\": \"September\", \"bijzonderheden_month_label\": \"September\", \"planning_credit_month_label\": \"November\", \"analyse_vorige_planning\": \"Maand\\nSeptember\\nWelke posts / content pijlers presteerden significant beter dan vorige maand?\\nLinkedIn en Instagram-reels presteerden beter wanneer Red Rock Agency zichtbaar werd via concreet branchebewijs: Design Post Amsterdam, DPA Academy en eventcontext. Vooral de LinkedIn-post en Design Post-reel maakten expertise tastbaar.\\nWelke posts / content pijlers presteerden significant slechter dan vorige maand?\\nStatische carrousels presteerden zwakker wanneer de eerste slide geen directe payoff gaf. De post van 18 september viel het meest terug doordat er weinig reden was om te swipen, bewaren of delen.\\nWelke formats, hooks, onderwerpen of timing zorgden voor deze resultaten?\\nEventcontext, medewerker in beeld en concrete woonbrancheduiding zorgden voor de sterkste signalen. Content format ontbreekt bij de meeste periode-uitingen, waardoor harde formatconclusies beperkt blijven; het patroon sluit wel aan bij eerdere sterke R07 (eventreel) en R10 (casevideo).\\nWelke succesvolle formats gaan we herhalen?\\nHerhaal R07 (eventreel met medewerker op locatie) en LinkedIn-eventposts met partner, doelgroep en take-away bovenaan. Gebruik bij cases R10 (casevideo met medewerkerduiding) wanneer resultaat of klantvraag snel zichtbaar is.\\nWelke formats / content leveren geen kwaliteit op en laten we achterwege?\\nLaat carrousels zonder duidelijke slide-1 payoff achterwege. Stop met lange uitlegopbouw waarin probleem, resultaat of Red Rock-les pas later zichtbaar wordt; herwerk zwakke posts naar korte expertreels of resultaatgerichte carrousels.\\nWelke nieuwe ideeën gaan we gecontroleerd testen?\\nTest in november: 1 LinkedIn-post met eventbewijs + duidelijke CTA, 1 Instagram-reel met Monique/Selah als expert op locatie en 1 carrousel waarin slide 1 direct een klantprobleem of resultaat benoemt.\", \"bijzonderheden\": \"Maand\\nSeptember\\nWat zijn wensen / eisen die vanuit de klant meegenomen moeten worden?\", \"stories\": [], \"has_analyse\": true, \"has_bijzonderheden\": true, \"period_link_source\": \"excel_content_maand_cel\"}, {\"sheet_name\": \"December 2026\", \"client_label\": \"Red Rock Agency\", \"planning_year\": 2026, \"planning_month\": 12, \"analysis_year\": 2026, \"analysis_month\": 9, \"analysis_month_label\": \"21 sep t/m 20 okt\", \"bijzonderheden_month_label\": \"21 sep t/m 20 okt\", \"planning_credit_month_label\": \"December 2026\", \"analyse_vorige_planning\": \"Maand\\n21 sep t/m 20 okt\\nWelke posts / content pijlers presteerden significant beter dan vorige maand?\\nVacature presteerde het sterkst: de vacaturereel (7-10, collega zingt de vacature) werd vaak doorgestuurd, hield de kijker lang vast en leverde nieuwe volgers op. Op LinkedIn gaf dezelfde vacature met sollicitatieroute in de post duidelijk meer uitgaande klikken dan de vacature van juli.\\nWelke posts / content pijlers presteerden significant slechter dan vorige maand?\\nStrategie & Expertise bleef achter: C13 (carrousel van video's, per video één collega) over AI kreeg weinig interactie buiten het eigen team. Er ging na 7-10 niets meer live op Instagram, terwijl er voor oktober acht reels gepland stonden (o.a. Meesters in de tuin, Beurs Eigen Huis, Nidum).\\nWelke formats, hooks, onderwerpen of timing zorgden voor deze resultaten?\\nEen persoonlijke, onverwachte opening (collega in beeld, humor, ondertiteling) en een concrete vervolgstap zorgden voor de beste resultaten. Content waarin de belofte alleen in de caption staat (AI-carrousel, 'Currently working on') gaf weinig reden om te swipen of te reageren; echt klantwerk hield kijkers wel vast tot de laatste slide.\\nWelke succesvolle formats gaan we herhalen?\\nHerhaal de vacaturereel als format met humor en collega in beeld, LinkedIn-posts met de vervolgstap in de post zelf, en 'Currently working on' als maandelijkse carrousel met echt klantwerk. R07 (eventreel met medewerker op locatie) en R10 (casevideo met medewerkerduiding) blijven de basis.\\nWelke formats / content leveren geen kwaliteit op en laten we achterwege?\\nLaat carrousels achterwege waarin slide 1 een beeld zonder tekst is en de belofte alleen in de caption staat (C13 AI-carrousel, slide 1 van 'Currently working on'). C07 (klantresultaat met medewerker op slide 1) en C09 (samenwerken met Red Rock) niet meer inzetten: beide herhaaldelijk zwak.\\nWelke nieuwe ideeën gaan we gecontroleerd testen?\\nTest het vacature-humorformat (collega in beeld, ondertiteling) ook voor expertise: een collega die in 15 seconden één klantvraag beantwoordt. Test 'Currently working on' met de projectvraag als tekst op elke slide, en plaats de geplande eventreels (R07) binnen een week na het event.\", \"bijzonderheden\": \"Maand\\n21 sep t/m 20 okt\\nWat zijn wensen / eisen die vanuit de klant meegenomen moeten worden?\\nCurrently working on, marketing trends 2026 \\nRed Rock recap 2026, ook voor Monique LinkedIn goede post !!!\\nSierlijke Dames - bouwhekdoeken VET concept. Extra case: Zolderidee. \\nGoede introducerende post: wij zijn red rock, wat doen wij en hoe is het om met ons samen te werken. (om te pinnen)\", \"stories\": [], \"has_analyse\": true, \"has_bijzonderheden\": true, \"period_link_source\": \"excel_content_maand_cel\"}], \"excel_analysis_context_meta\": {\"source_file\": \"RRO_Social strategie overzicht_2026.xlsx\", \"extracted_at\": \"2026-11-05T09:21:58.722256+00:00\", \"feedback_tov_present\": true, \"month_sheet_count\": 9}, \"canva_strategy_url\": \"https://www.canva.com/design/DAHDJ6X9OC8/sWWDjdR9u_jJaYsIlAtdvw/edit\", \"doelgroep\": \"MKB-ondernemers in wonen en outdoor.\"}",
       "source_notes_json": "[{\"bron\": \"Bestanden social agent / Klanten/Actief / Red-rock-agency.docx\", \"gebruik\": \"Tone of voice en kanaalregels overgenomen als starttekst.\"}, {\"bron\": \"RRO_Social strategie overzicht_2026.xlsx / December 2026\", \"gebruik\": \"Maandvragen overgenomen; geen nieuwe doelen verzonnen.\"}, {\"bron\": \"https://redrockagency.nl/ (+ /over-ons/, /diensten/, /contact/)\", \"gebruik\": \"Website, diensten, onderscheid, sectoren en contactadres aangevuld. Geen socialdoelen, materiaal of frequentie verzonnen. Geografisch werkgebied blijft open (adres ≠ werkgebied).\"}, \"Canva-strategie: https://www.canva.com/design/DAGqa-demo/view\", \"Canva-strategie: https://www.canva.com/design/DAHDJ6X9OC8/sWWDjdR9u_jJaYsIlAtdvw/edit\", \"PDF-strategie import: qa_test_strategie.pdf\", \"PDF-strategie import: hamster_synth_strategie.pdf\", \"PDF-strategie import: hamster_app.pdf\"]",
       "completed_at": null,
-      "updated_at": "2026-11-24T10:03:41.188285+00:00"
+      "updated_at": "2026-11-24T11:01:13.918082+00:00"
     }
   ],
   "targets": [],
@@ -12424,7 +12385,7 @@
       "format_id": null,
       "pillar_id": 6,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12434,7 +12395,7 @@
       "format_id": null,
       "pillar_id": 5,
       "hook": "Currently working on...",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12444,7 +12405,7 @@
       "format_id": 13,
       "pillar_id": 2,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12454,7 +12415,7 @@
       "format_id": 7,
       "pillar_id": 2,
       "hook": "4000+ inschrijvingen. 8000+ websitebezoekers",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12464,7 +12425,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "Alleen een naam. Geen merk. Geen website.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12474,7 +12435,7 @@
       "format_id": 23,
       "pillar_id": 2,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12484,7 +12445,7 @@
       "format_id": 27,
       "pillar_id": 2,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12494,7 +12455,7 @@
       "format_id": 20,
       "pillar_id": 4,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12504,7 +12465,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "Post gezien, aanvragen blijven uit",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12514,7 +12475,7 @@
       "format_id": 26,
       "pillar_id": 2,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12524,7 +12485,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "Outdoorbranche opgelet. Dit is wat de Nederlandse zoekdata zegt over jouw klant",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12534,7 +12495,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "We creeren merken voor anderen. Maar ons eigen merk? Dat was een ander verhaal",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12544,7 +12505,7 @@
       "format_id": 21,
       "pillar_id": 2,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12554,7 +12515,7 @@
       "format_id": null,
       "pillar_id": 5,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12564,7 +12525,7 @@
       "format_id": 18,
       "pillar_id": 2,
       "hook": "Van product naar online merk: zo maak je je verhaal herkenbaar, relevant en onderscheidend in de concurrerende markt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12574,7 +12535,7 @@
       "format_id": 5,
       "pillar_id": 5,
       "hook": "Highlights van juli",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12584,7 +12545,7 @@
       "format_id": null,
       "pillar_id": 7,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12594,7 +12555,7 @@
       "format_id": null,
       "pillar_id": 5,
       "hook": "Wij zijn geen standaard marketing bureau",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12604,7 +12565,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "Dit is Jet haar checklist voor een goede social media campagne. Laatste slide: Het resultaat? Meer aanvragen van de juiste klanten.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12614,7 +12575,7 @@
       "format_id": null,
       "pillar_id": 1,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12624,7 +12585,7 @@
       "format_id": null,
       "pillar_id": 4,
       "hook": "We praten niet alleen over jouw branche, we zitten er middenin",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12634,7 +12595,7 @@
       "format_id": null,
       "pillar_id": 5,
       "hook": "Vandaag bouwen we niet aan merken, maar aan ons team",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12644,7 +12605,7 @@
       "format_id": 25,
       "pillar_id": 5,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12654,7 +12615,7 @@
       "format_id": 23,
       "pillar_id": 1,
       "hook": "",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12664,7 +12625,7 @@
       "format_id": 23,
       "pillar_id": 1,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12674,7 +12635,7 @@
       "format_id": 9,
       "pillar_id": 2,
       "hook": "Dit betekent samenwerken met Red Rock",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12684,7 +12645,7 @@
       "format_id": 23,
       "pillar_id": 1,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12694,7 +12655,7 @@
       "format_id": 21,
       "pillar_id": 2,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12704,7 +12665,7 @@
       "format_id": 12,
       "pillar_id": 1,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12714,7 +12675,7 @@
       "format_id": 8,
       "pillar_id": 1,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12724,7 +12685,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "Dit zijn de marketingfouten die wij direct zien",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12734,7 +12695,7 @@
       "format_id": 12,
       "pillar_id": 2,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12744,7 +12705,7 @@
       "format_id": 22,
       "pillar_id": 5,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12754,7 +12715,7 @@
       "format_id": 21,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12764,7 +12725,7 @@
       "format_id": 20,
       "pillar_id": 4,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12774,7 +12735,7 @@
       "format_id": 15,
       "pillar_id": 1,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12784,7 +12745,7 @@
       "format_id": 11,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12794,7 +12755,7 @@
       "format_id": 7,
       "pillar_id": 2,
       "hook": "Van een groot bereik naar uitverkocht event",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12804,7 +12765,7 @@
       "format_id": 4,
       "pillar_id": 2,
       "hook": "NIet iedereen zal het met ons een zijn maar, Ai kan een merketing bureau echt niet vervangen.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12814,7 +12775,7 @@
       "format_id": 19,
       "pillar_id": 5,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12824,7 +12785,7 @@
       "format_id": 10,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12834,7 +12795,7 @@
       "format_id": 15,
       "pillar_id": 1,
       "hook": "een strategie die converteert",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12844,7 +12805,7 @@
       "format_id": 18,
       "pillar_id": 4,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12854,7 +12815,7 @@
       "format_id": 5,
       "pillar_id": 5,
       "hook": "Zo ziet Selah haar week als social expert eruit.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12864,7 +12825,7 @@
       "format_id": 6,
       "pillar_id": 1,
       "hook": "Hoe wij met een doordachte social media strategie hebben gezorgd voor meer zichtbaarheid.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12874,7 +12835,7 @@
       "format_id": 17,
       "pillar_id": 1,
       "hook": "",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12884,7 +12845,7 @@
       "format_id": 16,
       "pillar_id": 2,
       "hook": "10 social media tips die nu werken",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12894,7 +12855,7 @@
       "format_id": 5,
       "pillar_id": 5,
       "hook": "Een week achter de schermen bij een online agency",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12904,7 +12865,7 @@
       "format_id": 4,
       "pillar_id": 4,
       "hook": "Verkoop jij als vavstgoedbedrijf nog onvoldoende woningen?",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12914,7 +12875,7 @@
       "format_id": 3,
       "pillar_id": 4,
       "hook": "Monique legt je ui twaarom je juist nu zichtbaar moet zijn",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12924,7 +12885,7 @@
       "format_id": 14,
       "pillar_id": 1,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12934,7 +12895,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12944,7 +12905,7 @@
       "format_id": null,
       "pillar_id": 1,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12954,7 +12915,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12964,7 +12925,7 @@
       "format_id": 15,
       "pillar_id": 1,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12974,7 +12935,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12984,7 +12945,7 @@
       "format_id": 15,
       "pillar_id": 1,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -12994,7 +12955,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13004,7 +12965,7 @@
       "format_id": 2,
       "pillar_id": 1,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13014,7 +12975,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13024,7 +12985,7 @@
       "format_id": null,
       "pillar_id": 4,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13034,7 +12995,7 @@
       "format_id": null,
       "pillar_id": 3,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13044,7 +13005,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13054,7 +13015,7 @@
       "format_id": 2,
       "pillar_id": 1,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13064,7 +13025,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13074,7 +13035,7 @@
       "format_id": 1,
       "pillar_id": 1,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13084,7 +13045,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13094,7 +13055,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13104,7 +13065,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13114,7 +13075,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13124,7 +13085,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13134,7 +13095,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "nvt",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13144,7 +13105,7 @@
       "format_id": null,
       "pillar_id": null,
       "hook": "",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13154,7 +13115,7 @@
       "format_id": null,
       "pillar_id": null,
       "hook": "",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13164,7 +13125,7 @@
       "format_id": null,
       "pillar_id": null,
       "hook": "",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13174,7 +13135,7 @@
       "format_id": 24,
       "pillar_id": 1,
       "hook": "Video production by Red Rock Agency",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13184,7 +13145,7 @@
       "format_id": 31,
       "pillar_id": 1,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13194,7 +13155,7 @@
       "format_id": null,
       "pillar_id": null,
       "hook": "",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13204,7 +13165,7 @@
       "format_id": null,
       "pillar_id": 6,
       "hook": "Vacature social visual creator",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13214,7 +13175,7 @@
       "format_id": null,
       "pillar_id": 6,
       "hook": "Kom jij ons creatieve team versterken?",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13224,7 +13185,7 @@
       "format_id": null,
       "pillar_id": null,
       "hook": "",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13234,7 +13195,7 @@
       "format_id": 28,
       "pillar_id": 1,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13244,7 +13205,7 @@
       "format_id": null,
       "pillar_id": null,
       "hook": "",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13254,7 +13215,7 @@
       "format_id": null,
       "pillar_id": 4,
       "hook": "Maaike over de ontwikkelingen in de branche wat betreft AI",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13264,7 +13225,7 @@
       "format_id": null,
       "pillar_id": 7,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13274,7 +13235,7 @@
       "format_id": null,
       "pillar_id": 2,
       "hook": "De woonbranche vraagt om een andere marketingaanpak dan een standaard plan",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13284,7 +13245,7 @@
       "format_id": null,
       "pillar_id": 7,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13294,7 +13255,7 @@
       "format_id": null,
       "pillar_id": 4,
       "hook": "Red Rock Agency x Design Post Amsterdam: samen bouwen aan meer online zichtbaarheid voor interieurprofessionals",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13304,7 +13265,7 @@
       "format_id": null,
       "pillar_id": null,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13314,7 +13275,7 @@
       "format_id": 20,
       "pillar_id": 4,
       "hook": "nvt.",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13324,7 +13285,7 @@
       "format_id": 1,
       "pillar_id": 4,
       "hook": "10 social media tips die nu werken",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13334,7 +13295,7 @@
       "format_id": null,
       "pillar_id": 1,
       "hook": "Van merkgevoel naar een sterk merkfundament",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -13344,7 +13305,7 @@
       "format_id": null,
       "pillar_id": null,
       "hook": "",
-      "updated_at": "2026-11-24T10:03:41.188285+00:00",
+      "updated_at": "2026-11-24T11:01:13.918082+00:00",
       "content_soort_raw": null,
       "format_code_raw": null,
       "figma_url": null
@@ -17815,18 +17776,34 @@
       "id": 1,
       "period_year": 2027,
       "period_month": 12,
+      "run_scope": "simulation",
       "timezone": "Europe/Amsterdam",
       "scheduled_for": "2027-12-01",
       "report_id": 46,
       "mode": "simulation_no_paid_ai",
       "paid_ai_called": 0,
+      "caught_up": 0,
+      "trigger_source": "",
       "attempt_count": 2,
       "status": "completed",
+      "claim_token": "",
+      "claim_expires_at": "",
       "detail": "Herstart/nieuwe poging opgevangen: bestaand rapport #46 behouden (geen duplicaat).",
       "created_at": "2026-11-24T11:11:58.866589+01:00",
       "updated_at": "2026-11-24T11:12:50.210666+01:00"
     }
   ],
+  "monthly_trend_planner_settings": {
+    "id": 1,
+    "production_enabled": 1,
+    "catchup_enabled": 1,
+    "active_from": "2026-12-01",
+    "last_external_trigger_at": null,
+    "last_external_trigger_mode": null,
+    "last_external_trigger_source": null,
+    "last_external_trigger_result": null,
+    "updated_at": "2026-11-24T12:01:14.963094+01:00"
+  },
   "activity_events": [
     {
       "id": 1,
@@ -17838,7 +17815,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593189+00:00"
+      "created_at": "2026-11-24T11:01:15.012387+00:00"
     },
     {
       "id": 2,
@@ -17850,7 +17827,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593233+00:00"
+      "created_at": "2026-11-24T11:01:15.012449+00:00"
     },
     {
       "id": 3,
@@ -17862,7 +17839,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593247+00:00"
+      "created_at": "2026-11-24T11:01:15.012467+00:00"
     },
     {
       "id": 4,
@@ -17874,7 +17851,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593257+00:00"
+      "created_at": "2026-11-24T11:01:15.012479+00:00"
     },
     {
       "id": 5,
@@ -17886,7 +17863,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593265+00:00"
+      "created_at": "2026-11-24T11:01:15.012488+00:00"
     },
     {
       "id": 6,
@@ -17898,7 +17875,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593273+00:00"
+      "created_at": "2026-11-24T11:01:15.012498+00:00"
     },
     {
       "id": 7,
@@ -17910,7 +17887,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593280+00:00"
+      "created_at": "2026-11-24T11:01:15.012507+00:00"
     },
     {
       "id": 8,
@@ -17922,7 +17899,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593287+00:00"
+      "created_at": "2026-11-24T11:01:15.012517+00:00"
     },
     {
       "id": 9,
@@ -17934,7 +17911,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593297+00:00"
+      "created_at": "2026-11-24T11:01:15.012526+00:00"
     },
     {
       "id": 10,
@@ -17946,7 +17923,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593305+00:00"
+      "created_at": "2026-11-24T11:01:15.012563+00:00"
     },
     {
       "id": 11,
@@ -17958,7 +17935,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593312+00:00"
+      "created_at": "2026-11-24T11:01:15.012577+00:00"
     },
     {
       "id": 12,
@@ -17970,7 +17947,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593319+00:00"
+      "created_at": "2026-11-24T11:01:15.012588+00:00"
     },
     {
       "id": 13,
@@ -17982,7 +17959,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593327+00:00"
+      "created_at": "2026-11-24T11:01:15.012597+00:00"
     },
     {
       "id": 14,
@@ -17994,7 +17971,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593334+00:00"
+      "created_at": "2026-11-24T11:01:15.012607+00:00"
     },
     {
       "id": 15,
@@ -18006,7 +17983,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593341+00:00"
+      "created_at": "2026-11-24T11:01:15.012616+00:00"
     },
     {
       "id": 16,
@@ -18018,7 +17995,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593348+00:00"
+      "created_at": "2026-11-24T11:01:15.012626+00:00"
     },
     {
       "id": 17,
@@ -18030,7 +18007,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593356+00:00"
+      "created_at": "2026-11-24T11:01:15.012634+00:00"
     },
     {
       "id": 18,
@@ -18042,7 +18019,7 @@
       "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
       "source_ref": "import",
       "is_error": 1,
-      "created_at": "2026-11-24T10:03:41.593364+00:00"
+      "created_at": "2026-11-24T11:01:15.012643+00:00"
     },
     {
       "id": 19,
@@ -18054,7 +18031,7 @@
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "import",
       "is_error": 1,
-      "created_at": "2026-11-24T10:03:41.593372+00:00"
+      "created_at": "2026-11-24T11:01:15.012651+00:00"
     },
     {
       "id": 20,
@@ -18066,7 +18043,7 @@
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "import",
       "is_error": 1,
-      "created_at": "2026-11-24T10:03:41.593379+00:00"
+      "created_at": "2026-11-24T11:01:15.012659+00:00"
     },
     {
       "id": 21,
@@ -18078,7 +18055,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593386+00:00"
+      "created_at": "2026-11-24T11:01:15.012666+00:00"
     },
     {
       "id": 22,
@@ -18090,7 +18067,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593393+00:00"
+      "created_at": "2026-11-24T11:01:15.012673+00:00"
     },
     {
       "id": 23,
@@ -18102,7 +18079,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593401+00:00"
+      "created_at": "2026-11-24T11:01:15.012680+00:00"
     },
     {
       "id": 24,
@@ -18114,7 +18091,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593408+00:00"
+      "created_at": "2026-11-24T11:01:15.012687+00:00"
     },
     {
       "id": 25,
@@ -18126,7 +18103,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593417+00:00"
+      "created_at": "2026-11-24T11:01:15.012698+00:00"
     },
     {
       "id": 26,
@@ -18138,7 +18115,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593425+00:00"
+      "created_at": "2026-11-24T11:01:15.012707+00:00"
     },
     {
       "id": 27,
@@ -18150,7 +18127,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593432+00:00"
+      "created_at": "2026-11-24T11:01:15.012714+00:00"
     },
     {
       "id": 28,
@@ -18162,7 +18139,7 @@
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "import",
       "is_error": 1,
-      "created_at": "2026-11-24T10:03:41.593440+00:00"
+      "created_at": "2026-11-24T11:01:15.012732+00:00"
     },
     {
       "id": 29,
@@ -18174,7 +18151,7 @@
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "import",
       "is_error": 1,
-      "created_at": "2026-11-24T10:03:41.593448+00:00"
+      "created_at": "2026-11-24T11:01:15.012740+00:00"
     },
     {
       "id": 30,
@@ -18186,7 +18163,7 @@
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "import",
       "is_error": 1,
-      "created_at": "2026-11-24T10:03:41.593455+00:00"
+      "created_at": "2026-11-24T11:01:15.012748+00:00"
     },
     {
       "id": 31,
@@ -18198,7 +18175,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593462+00:00"
+      "created_at": "2026-11-24T11:01:15.012756+00:00"
     },
     {
       "id": 32,
@@ -18210,7 +18187,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593470+00:00"
+      "created_at": "2026-11-24T11:01:15.012763+00:00"
     },
     {
       "id": 33,
@@ -18222,7 +18199,7 @@
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "import",
       "is_error": 1,
-      "created_at": "2026-11-24T10:03:41.593477+00:00"
+      "created_at": "2026-11-24T11:01:15.012771+00:00"
     },
     {
       "id": 34,
@@ -18234,7 +18211,7 @@
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "import",
       "is_error": 1,
-      "created_at": "2026-11-24T10:03:41.593484+00:00"
+      "created_at": "2026-11-24T11:01:15.012780+00:00"
     },
     {
       "id": 35,
@@ -18246,7 +18223,7 @@
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "import",
       "is_error": 1,
-      "created_at": "2026-11-24T10:03:41.593496+00:00"
+      "created_at": "2026-11-24T11:01:15.012787+00:00"
     },
     {
       "id": 36,
@@ -18258,7 +18235,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593505+00:00"
+      "created_at": "2026-11-24T11:01:15.012794+00:00"
     },
     {
       "id": 37,
@@ -18270,7 +18247,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593513+00:00"
+      "created_at": "2026-11-24T11:01:15.012802+00:00"
     },
     {
       "id": 38,
@@ -18282,7 +18259,7 @@
       "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
       "source_ref": "import",
       "is_error": 1,
-      "created_at": "2026-11-24T10:03:41.593520+00:00"
+      "created_at": "2026-11-24T11:01:15.012810+00:00"
     },
     {
       "id": 39,
@@ -18294,7 +18271,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593528+00:00"
+      "created_at": "2026-11-24T11:01:15.012818+00:00"
     },
     {
       "id": 40,
@@ -18306,7 +18283,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593536+00:00"
+      "created_at": "2026-11-24T11:01:15.012825+00:00"
     },
     {
       "id": 41,
@@ -18318,7 +18295,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593543+00:00"
+      "created_at": "2026-11-24T11:01:15.012832+00:00"
     },
     {
       "id": 42,
@@ -18330,7 +18307,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593550+00:00"
+      "created_at": "2026-11-24T11:01:15.012839+00:00"
     },
     {
       "id": 43,
@@ -18342,7 +18319,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593559+00:00"
+      "created_at": "2026-11-24T11:01:15.012848+00:00"
     },
     {
       "id": 44,
@@ -18354,7 +18331,7 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593566+00:00"
+      "created_at": "2026-11-24T11:01:15.012855+00:00"
     },
     {
       "id": 45,
@@ -18366,7 +18343,1121 @@
       "details": "",
       "source_ref": "import",
       "is_error": 0,
-      "created_at": "2026-11-24T10:03:41.593573+00:00"
+      "created_at": "2026-11-24T11:01:15.012863+00:00"
+    },
+    {
+      "id": 46,
+      "client_id": 1,
+      "occurred_at": "2026-11-24T11:11:58.880526+01:00",
+      "activity_type": "ai",
+      "status": "mock_completed",
+      "title": "AI · gemini-3.5-flash-lite · maaike-rapporten-v2.2",
+      "details": "Monthly auto simulation report id=46; paid_ai_called=False.",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012871+00:00"
+    },
+    {
+      "id": 47,
+      "client_id": 1,
+      "occurred_at": "2026-11-24T11:11:58.880526+01:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (trend): Algemeen trendrapport – december 2027 · MOCK",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012878+00:00"
+    },
+    {
+      "id": 48,
+      "client_id": 1,
+      "occurred_at": "2026-11-19T07:32:23.257372+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): HAMSTER QA sept→nov mock (geen betaalde AI) · MOCK",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012886+00:00"
+    },
+    {
+      "id": 49,
+      "client_id": 1,
+      "occurred_at": "2026-11-19T07:32:23.257372+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): HAMSTER QA sept→nov mock (geen betaalde AI) · MOCK",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012894+00:00"
+    },
+    {
+      "id": 50,
+      "client_id": 1,
+      "occurred_at": "2026-11-19T07:32:22.324295+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012902+00:00"
+    },
+    {
+      "id": 51,
+      "client_id": 1,
+      "occurred_at": "2026-11-19T07:32:22.324295+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012909+00:00"
+    },
+    {
+      "id": 52,
+      "client_id": 1,
+      "occurred_at": "2026-11-11T07:04:33.474997+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026 (QA notes→aanbevelingen)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012917+00:00"
+    },
+    {
+      "id": 53,
+      "client_id": 1,
+      "occurred_at": "2026-11-11T07:04:33.474997+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026 (QA notes→aanbevelingen)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012924+00:00"
+    },
+    {
+      "id": 54,
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:55:30.615851+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse 09-2026 (planning)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012931+00:00"
+    },
+    {
+      "id": 55,
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:55:30.615851+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse 09-2026 (planning)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012938+00:00"
+    },
+    {
+      "id": 56,
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:11:06.281696+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse 09-2026 (planning)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012945+00:00"
+    },
+    {
+      "id": 57,
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:11:06.281696+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse 09-2026 (planning)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012952+00:00"
+    },
+    {
+      "id": 58,
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:11:06.195172+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): HAMSTER QA sept→nov mock (geen betaalde AI) · MOCK",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012960+00:00"
+    },
+    {
+      "id": 59,
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:11:06.195172+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): HAMSTER QA sept→nov mock (geen betaalde AI) · MOCK",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012967+00:00"
+    },
+    {
+      "id": 60,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:17:58.061574+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012974+00:00"
+    },
+    {
+      "id": 61,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:17:58.061574+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012982+00:00"
+    },
+    {
+      "id": 62,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:13:08.652789+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI) depth",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012989+00:00"
+    },
+    {
+      "id": 63,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:13:08.652789+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI) depth",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.012996+00:00"
+    },
+    {
+      "id": 64,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:05:54.093277+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013004+00:00"
+    },
+    {
+      "id": 65,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:05:54.093277+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013011+00:00"
+    },
+    {
+      "id": 66,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:05:42.152832+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013020+00:00"
+    },
+    {
+      "id": 67,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:05:42.152832+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013028+00:00"
+    },
+    {
+      "id": 68,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:04:57.079933+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013035+00:00"
+    },
+    {
+      "id": 69,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:04:57.079933+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013042+00:00"
+    },
+    {
+      "id": 70,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:17:10.020314+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013050+00:00"
+    },
+    {
+      "id": 71,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:17:10.020314+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013056+00:00"
+    },
+    {
+      "id": 72,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:16:36.782931+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013064+00:00"
+    },
+    {
+      "id": 73,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:16:36.782931+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013070+00:00"
+    },
+    {
+      "id": 74,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:16:24.889475+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013077+00:00"
+    },
+    {
+      "id": 75,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:16:24.889475+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013084+00:00"
+    },
+    {
+      "id": 76,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:25:21.276721+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013091+00:00"
+    },
+    {
+      "id": 77,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:25:21.276721+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013099+00:00"
+    },
+    {
+      "id": 78,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:20:34.871105+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013106+00:00"
+    },
+    {
+      "id": 79,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:20:34.871105+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013113+00:00"
+    },
+    {
+      "id": 80,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:19:10.096602+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026 — JSON-syntaxherstel van #49",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013120+00:00"
+    },
+    {
+      "id": 81,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:19:10.096602+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026 — JSON-syntaxherstel van #49",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013127+00:00"
+    },
+    {
+      "id": 82,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:16:40.533603+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013135+00:00"
+    },
+    {
+      "id": 83,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:16:40.533603+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013143+00:00"
+    },
+    {
+      "id": 84,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:19:51.486097+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013150+00:00"
+    },
+    {
+      "id": 85,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:19:51.486097+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013157+00:00"
+    },
+    {
+      "id": 86,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:19:32.391596+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013164+00:00"
+    },
+    {
+      "id": 87,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:19:32.391596+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013171+00:00"
+    },
+    {
+      "id": 88,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:16:42.734869+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013178+00:00"
+    },
+    {
+      "id": 89,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:16:42.734869+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013186+00:00"
+    },
+    {
+      "id": 90,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:53.018805+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013193+00:00"
+    },
+    {
+      "id": 91,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:53.018805+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013201+00:00"
+    },
+    {
+      "id": 92,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:16.954752+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (trend): Social trends – planning september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013207+00:00"
+    },
+    {
+      "id": 93,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:16.954752+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (trend): Social trends – planning september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013215+00:00"
+    },
+    {
+      "id": 94,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:11.402042+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013221+00:00"
+    },
+    {
+      "id": 95,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:11.402042+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013232+00:00"
+    },
+    {
+      "id": 96,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:02:13.539275+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-10 (partial — without trend report)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013240+00:00"
+    },
+    {
+      "id": 97,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:02:13.539275+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-10 (partial — without trend report)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013247+00:00"
+    },
+    {
+      "id": 98,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:00:40.086755+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-10 (partial — without trend report)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013254+00:00"
+    },
+    {
+      "id": 99,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:00:40.086755+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-10 (partial — without trend report)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013261+00:00"
+    },
+    {
+      "id": 100,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T07:35:00.579451+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013268+00:00"
+    },
+    {
+      "id": 101,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T07:35:00.579451+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013283+00:00"
+    },
+    {
+      "id": 102,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T07:30:46.440314+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #17 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013292+00:00"
+    },
+    {
+      "id": 103,
+      "client_id": 1,
+      "occurred_at": "2026-11-09T07:30:46.440314+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #17 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013299+00:00"
+    },
+    {
+      "id": 104,
+      "client_id": 1,
+      "occurred_at": "2026-11-06T12:35:38.395094+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #17 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013307+00:00"
+    },
+    {
+      "id": 105,
+      "client_id": 1,
+      "occurred_at": "2026-11-06T12:35:38.395094+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #17 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013315+00:00"
+    },
+    {
+      "id": 106,
+      "client_id": 1,
+      "occurred_at": "2026-11-06T11:03:01.633792+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #16 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013322+00:00"
+    },
+    {
+      "id": 107,
+      "client_id": 1,
+      "occurred_at": "2026-11-06T11:03:01.633792+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #16 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013330+00:00"
+    },
+    {
+      "id": 108,
+      "client_id": 1,
+      "occurred_at": "2026-11-06T10:44:13.631481+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): QA DEMO from #11 — analyse 2026-09 → planning 2026-11 + trend #15 · MOCK",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013338+00:00"
+    },
+    {
+      "id": 109,
+      "client_id": 1,
+      "occurred_at": "2026-11-06T10:44:13.631481+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): QA DEMO from #11 — analyse 2026-09 → planning 2026-11 + trend #15 · MOCK",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013345+00:00"
+    },
+    {
+      "id": 110,
+      "client_id": 1,
+      "occurred_at": "2026-11-05T11:55:04.827084+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (trend): Social trends – planning november 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013352+00:00"
+    },
+    {
+      "id": 111,
+      "client_id": 1,
+      "occurred_at": "2026-11-05T11:55:04.827084+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (trend): Social trends – planning november 2026",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013359+00:00"
+    },
+    {
+      "id": 112,
+      "client_id": 1,
+      "occurred_at": "2026-11-05T11:39:57.533639+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen) — v3 concept",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013367+00:00"
+    },
+    {
+      "id": 113,
+      "client_id": 1,
+      "occurred_at": "2026-11-05T11:39:57.533639+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen) — v3 concept",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013374+00:00"
+    },
+    {
+      "id": 114,
+      "client_id": 1,
+      "occurred_at": "2026-11-05T10:10:43.759973+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen) — v2 concept",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013384+00:00"
+    },
+    {
+      "id": 115,
+      "client_id": 1,
+      "occurred_at": "2026-11-05T10:10:43.759973+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen) — v2 concept",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013399+00:00"
+    },
+    {
+      "id": 116,
+      "client_id": 1,
+      "occurred_at": "2026-11-05T10:07:22.372840+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013416+00:00"
+    },
+    {
+      "id": 117,
+      "client_id": 1,
+      "occurred_at": "2026-11-05T10:07:22.372840+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013431+00:00"
+    },
+    {
+      "id": 118,
+      "client_id": 1,
+      "occurred_at": "2026-11-05T09:21:58.760114+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-11",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013440+00:00"
+    },
+    {
+      "id": 119,
+      "client_id": 1,
+      "occurred_at": "2026-11-05T09:21:58.760114+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-11",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013447+00:00"
+    },
+    {
+      "id": 120,
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:58:58.195014+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report) — JSON-syntaxherstel van #8",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013455+00:00"
+    },
+    {
+      "id": 121,
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:58:58.195014+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report) — JSON-syntaxherstel van #8",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013463+00:00"
+    },
+    {
+      "id": 122,
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:51:25.315241+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report)",
+      "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013471+00:00"
+    },
+    {
+      "id": 123,
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:51:25.315241+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report)",
+      "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
+      "source_ref": "import",
+      "is_error": 1,
+      "created_at": "2026-11-24T11:01:15.013479+00:00"
+    },
+    {
+      "id": 124,
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:22:17.942884+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013493+00:00"
+    },
+    {
+      "id": 125,
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:22:17.942884+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013510+00:00"
+    },
+    {
+      "id": 126,
+      "client_id": 1,
+      "occurred_at": "2026-11-02T10:04:39.162570+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013522+00:00"
+    },
+    {
+      "id": 127,
+      "client_id": 1,
+      "occurred_at": "2026-11-02T10:04:39.162570+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013549+00:00"
+    },
+    {
+      "id": 128,
+      "client_id": 1,
+      "occurred_at": "2026-11-02T10:01:06.681770+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013566+00:00"
+    },
+    {
+      "id": 129,
+      "client_id": 1,
+      "occurred_at": "2026-11-02T10:01:06.681770+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013580+00:00"
+    },
+    {
+      "id": 130,
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:24:29.917227+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (trend): Gemaakt in 2026-10 | Voor 2026-12 · MOCK",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013588+00:00"
+    },
+    {
+      "id": 131,
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:24:29.917227+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (trend): Gemaakt in 2026-10 | Voor 2026-12 · MOCK",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013596+00:00"
+    },
+    {
+      "id": 132,
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:23:55.034090+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013604+00:00"
+    },
+    {
+      "id": 133,
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:23:55.034090+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013611+00:00"
+    },
+    {
+      "id": 134,
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:23:55.019522+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (trend): Gemaakt in 2026-10 | Voor 2026-12 (internetonderzoek)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013619+00:00"
+    },
+    {
+      "id": 135,
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:23:55.019522+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (trend): Gemaakt in 2026-10 | Voor 2026-12 (internetonderzoek)",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013626+00:00"
+    },
+    {
+      "id": 136,
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:14:24.319778+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): Klantrapport planning 2026-09 · MOCK",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013633+00:00"
+    },
+    {
+      "id": 137,
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:14:24.319778+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): Klantrapport planning 2026-09 · MOCK",
+      "details": "",
+      "source_ref": "import",
+      "is_error": 0,
+      "created_at": "2026-11-24T11:01:15.013641+00:00"
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-24T11:11:58.880526+01:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (trend): Algemeen trendrapport – december 2027 · MOCK",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
     },
     {
       "client_id": 1,
@@ -18375,7 +19466,7 @@
       "status": "mock_completed",
       "title": "AI · gemini-3.5-flash-lite · maaike-rapporten-v2.2",
       "details": "Monthly auto simulation report id=46; paid_ai_called=False.",
-      "source_ref": "ai_usage_events",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18405,7 +19496,47 @@
       "status": "mock_completed",
       "title": "Report (client): HAMSTER QA sept→nov mock (geen betaalde AI) · MOCK",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-19T07:32:23.257372+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): HAMSTER QA sept→nov mock (geen betaalde AI) · MOCK",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-19T07:32:23.257372+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): HAMSTER QA sept→nov mock (geen betaalde AI) · MOCK",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-19T07:32:22.324295+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-19T07:32:22.324295+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18445,7 +19576,47 @@
       "status": "completed",
       "title": "Report (client): Red Rock – analyse september 2026 (QA notes→aanbevelingen)",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-11T07:04:33.474997+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026 (QA notes→aanbevelingen)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-11T07:04:33.474997+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026 (QA notes→aanbevelingen)",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:55:30.615851+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse 09-2026 (planning)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:55:30.615851+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse 09-2026 (planning)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18485,7 +19656,47 @@
       "status": "prepared",
       "title": "Report (client): Red Rock – analyse 09-2026 (planning)",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:11:06.281696+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse 09-2026 (planning)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:11:06.281696+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse 09-2026 (planning)",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:11:06.195172+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): HAMSTER QA sept→nov mock (geen betaalde AI) · MOCK",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-10T12:11:06.195172+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): HAMSTER QA sept→nov mock (geen betaalde AI) · MOCK",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18525,7 +19736,47 @@
       "status": "prepared",
       "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:17:58.061574+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:17:58.061574+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:13:08.652789+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI) depth",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:13:08.652789+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI) depth",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18565,7 +19816,47 @@
       "status": "prepared",
       "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:05:54.093277+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:05:54.093277+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:05:42.152832+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:05:42.152832+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18605,7 +19896,47 @@
       "status": "prepared",
       "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:04:57.079933+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T14:04:57.079933+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Bruine Beer sept→nov (geen AI)",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:17:10.020314+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:17:10.020314+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18645,7 +19976,47 @@
       "status": "prepared",
       "title": "Report (client): QA Red Rock sept→nov (geen AI)",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:16:36.782931+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:16:36.782931+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:16:24.889475+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T13:16:24.889475+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): QA Red Rock sept→nov (geen AI)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18685,7 +20056,47 @@
       "status": "completed",
       "title": "Report (client): Red Rock – analyse september 2026",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:25:21.276721+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:25:21.276721+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:20:34.871105+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:20:34.871105+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18725,6 +20136,26 @@
       "status": "completed",
       "title": "Report (client): Red Rock – analyse september 2026 — JSON-syntaxherstel van #49",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:19:10.096602+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026 — JSON-syntaxherstel van #49",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:19:10.096602+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026 — JSON-syntaxherstel van #49",
+      "details": "",
       "source_ref": "client_reports",
       "is_error": 0
     },
@@ -18745,7 +20176,47 @@
       "status": "failed",
       "title": "Report (client): Red Rock – analyse september 2026",
       "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:16:40.533603+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T12:16:40.533603+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
       "source_ref": "client_reports",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:19:51.486097+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:19:51.486097+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
       "is_error": 1
     },
     {
@@ -18785,6 +20256,26 @@
       "status": "failed",
       "title": "Report (client): Red Rock – analyse september 2026",
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:19:32.391596+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:19:32.391596+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "client_reports",
       "is_error": 1
     },
@@ -18805,7 +20296,47 @@
       "status": "completed",
       "title": "Report (client): Red Rock – analyse september 2026",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:16:42.734869+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:16:42.734869+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:53.018805+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:53.018805+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18845,7 +20376,47 @@
       "status": "prepared",
       "title": "Report (trend): Social trends – planning september 2026",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:16.954752+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (trend): Social trends – planning september 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:16.954752+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (trend): Social trends – planning september 2026",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:11.402042+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:14:11.402042+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18885,7 +20456,47 @@
       "status": "prepared",
       "title": "Report (client): Client report analyse 2026-09 → planning 2026-10 (partial — without trend report)",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:02:13.539275+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-10 (partial — without trend report)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:02:13.539275+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-10 (partial — without trend report)",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:00:40.086755+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-10 (partial — without trend report)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T11:00:40.086755+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-10 (partial — without trend report)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -18925,6 +20536,26 @@
       "status": "completed",
       "title": "Report (client): Red Rock – analyse september 2026",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T07:35:00.579451+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T07:35:00.579451+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Red Rock – analyse september 2026",
+      "details": "",
       "source_ref": "client_reports",
       "is_error": 0
     },
@@ -18945,7 +20576,47 @@
       "status": "failed",
       "title": "Report (client): QA REAL from #17 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T07:30:46.440314+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #17 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-09T07:30:46.440314+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #17 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "client_reports",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-06T12:35:38.395094+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #17 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-06T12:35:38.395094+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #17 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
       "is_error": 1
     },
     {
@@ -18985,6 +20656,26 @@
       "status": "failed",
       "title": "Report (client): QA REAL from #16 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-06T11:03:01.633792+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #16 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-06T11:03:01.633792+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): QA REAL from #16 — analyse 2026-09 → planning 2026-11 + trend #15 (gemini-3.8-flash)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "client_reports",
       "is_error": 1
     },
@@ -19005,7 +20696,47 @@
       "status": "mock_completed",
       "title": "Report (client): QA DEMO from #11 — analyse 2026-09 → planning 2026-11 + trend #15 · MOCK",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-06T10:44:13.631481+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): QA DEMO from #11 — analyse 2026-09 → planning 2026-11 + trend #15 · MOCK",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-06T10:44:13.631481+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): QA DEMO from #11 — analyse 2026-09 → planning 2026-11 + trend #15 · MOCK",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-05T11:55:04.827084+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (trend): Social trends – planning november 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-05T11:55:04.827084+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (trend): Social trends – planning november 2026",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -19045,7 +20776,47 @@
       "status": "failed",
       "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen) — v3 concept",
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-05T11:39:57.533639+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen) — v3 concept",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-05T11:39:57.533639+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen) — v3 concept",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "client_reports",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-05T10:10:43.759973+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen) — v2 concept",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-05T10:10:43.759973+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen) — v2 concept",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
       "is_error": 1
     },
     {
@@ -19085,6 +20856,26 @@
       "status": "failed",
       "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen)",
       "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-05T10:07:22.372840+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-05T10:07:22.372840+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (trend): Created in 2026-09 | For 2026-11 (handmatige bronnen)",
+      "details": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "source_ref": "client_reports",
       "is_error": 1
     },
@@ -19105,7 +20896,47 @@
       "status": "prepared",
       "title": "Report (client): Client report analyse 2026-09 → planning 2026-11",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-05T09:21:58.760114+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-11",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-05T09:21:58.760114+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Client report analyse 2026-09 → planning 2026-11",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:58:58.195014+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report) — JSON-syntaxherstel van #8",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:58:58.195014+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report) — JSON-syntaxherstel van #8",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -19145,6 +20976,26 @@
       "status": "failed",
       "title": "Report (client): Client report planning 2026-09 (partial — without trend report)",
       "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:51:25.315241+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report)",
+      "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 1
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:51:25.315241+00:00",
+      "activity_type": "report",
+      "status": "failed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report)",
+      "details": "Klantrapport onbruikbaar: AI-antwoord bevat geen geldige six_answers-JSON. Oorspronkelijke tekst is bewaard ter controle.",
       "source_ref": "client_reports",
       "is_error": 1
     },
@@ -19165,7 +21016,47 @@
       "status": "completed",
       "title": "Report (client): Client report planning 2026-09 (partial — without trend report)",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:22:17.942884+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-03T11:22:17.942884+00:00",
+      "activity_type": "report",
+      "status": "completed",
+      "title": "Report (client): Client report planning 2026-09 (partial — without trend report)",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-02T10:04:39.162570+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-02T10:04:39.162570+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -19205,7 +21096,47 @@
       "status": "prepared",
       "title": "Report (client): Klantrapport planning 2026-09",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-02T10:01:06.681770+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-11-02T10:01:06.681770+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:24:29.917227+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (trend): Gemaakt in 2026-10 | Voor 2026-12 · MOCK",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:24:29.917227+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (trend): Gemaakt in 2026-10 | Voor 2026-12 · MOCK",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
@@ -19245,6 +21176,26 @@
       "status": "prepared",
       "title": "Report (client): Klantrapport planning 2026-09",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:23:55.034090+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:23:55.034090+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (client): Klantrapport planning 2026-09",
+      "details": "",
       "source_ref": "client_reports",
       "is_error": 0
     },
@@ -19265,7 +21216,47 @@
       "status": "prepared",
       "title": "Report (trend): Gemaakt in 2026-10 | Voor 2026-12 (internetonderzoek)",
       "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:23:55.019522+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (trend): Gemaakt in 2026-10 | Voor 2026-12 (internetonderzoek)",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:23:55.019522+00:00",
+      "activity_type": "report",
+      "status": "prepared",
+      "title": "Report (trend): Gemaakt in 2026-10 | Voor 2026-12 (internetonderzoek)",
+      "details": "",
       "source_ref": "client_reports",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:14:24.319778+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): Klantrapport planning 2026-09 · MOCK",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
+      "is_error": 0
+    },
+    {
+      "client_id": 1,
+      "occurred_at": "2026-10-30T15:14:24.319778+00:00",
+      "activity_type": "report",
+      "status": "mock_completed",
+      "title": "Report (client): Klantrapport planning 2026-09 · MOCK",
+      "details": "",
+      "source_ref": "dashboard_activity_events",
       "is_error": 0
     },
     {
