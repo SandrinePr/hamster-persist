@@ -1,7 +1,7 @@
 {
   "format": "maaike-dashboard-backup",
   "version": 1,
-  "exported_at": "2026-11-24T14:16:40.862580+00:00",
+  "exported_at": "2026-11-24T14:20:43.459239+00:00",
   "secrets_excluded": true,
   "secret_tables_omitted": [
     "client_meta_secrets"
@@ -440,7 +440,8 @@
       "name": "Cases & Resultaten",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.119749+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 2,
@@ -448,7 +449,8 @@
       "name": "Strategie & Expertise",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.119749+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 3,
@@ -456,7 +458,8 @@
       "name": "Lancering",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.120750+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 4,
@@ -464,7 +467,8 @@
       "name": "Branche & Trends",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.120750+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 5,
@@ -472,7 +476,8 @@
       "name": "BTS",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.122031+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 6,
@@ -480,7 +485,8 @@
       "name": "Vacature",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.125565+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 7,
@@ -488,7 +494,8 @@
       "name": "nvt.",
       "explanation": "",
       "created_at": "2026-10-30T13:02:02.126564+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     }
   ],
   "content_hooks": [
@@ -498,7 +505,8 @@
       "name": "10 social media tips die nu werken",
       "explanation": "Geimporteerde hook; uitleg bijgewerkt in legenda.",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 2,
@@ -506,7 +514,8 @@
       "name": "4000+ inschrijvingen. 8000+ websitebezoekers",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 3,
@@ -514,7 +523,8 @@
       "name": "Alleen een naam. Geen merk. Geen website.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 4,
@@ -522,7 +532,8 @@
       "name": "Currently working on...",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 5,
@@ -530,7 +541,8 @@
       "name": "De woonbranche vraagt om een andere marketingaanpak dan een standaard plan",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 6,
@@ -538,7 +550,8 @@
       "name": "Dit betekent samenwerken met Red Rock",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 7,
@@ -546,7 +559,8 @@
       "name": "Dit is Jet haar checklist voor een goede social media campagne. Laatste slide: Het resultaat? Meer aanvragen van de juiste klanten.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 8,
@@ -554,7 +568,8 @@
       "name": "Dit zijn de marketingfouten die wij direct zien",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 9,
@@ -562,7 +577,8 @@
       "name": "een strategie die converteert",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 10,
@@ -570,7 +586,8 @@
       "name": "Een week achter de schermen bij een online agency",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 11,
@@ -578,7 +595,8 @@
       "name": "Highlights van juli",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 12,
@@ -586,7 +604,8 @@
       "name": "Hoe wij met een doordachte social media strategie hebben gezorgd voor meer zichtbaarheid.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 13,
@@ -594,7 +613,8 @@
       "name": "Kom jij ons creatieve team versterken?",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 14,
@@ -602,7 +622,8 @@
       "name": "Maaike over de ontwikkelingen in de branche wat betreft AI",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 15,
@@ -610,7 +631,8 @@
       "name": "Monique legt je ui twaarom je juist nu zichtbaar moet zijn",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 16,
@@ -618,7 +640,8 @@
       "name": "NIet iedereen zal het met ons een zijn maar, Ai kan een merketing bureau echt niet vervangen.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 17,
@@ -626,7 +649,8 @@
       "name": "nvt",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 18,
@@ -634,7 +658,8 @@
       "name": "nvt.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 19,
@@ -642,7 +667,8 @@
       "name": "Outdoorbranche opgelet. Dit is wat de Nederlandse zoekdata zegt over jouw klant",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 20,
@@ -650,7 +676,8 @@
       "name": "Post gezien, aanvragen blijven uit",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 21,
@@ -658,7 +685,8 @@
       "name": "Red Rock Agency x Design Post Amsterdam: samen bouwen aan meer online zichtbaarheid voor interieurprofessionals",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 22,
@@ -666,7 +694,8 @@
       "name": "Vacature social visual creator",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 23,
@@ -674,7 +703,8 @@
       "name": "Van een groot bereik naar uitverkocht event",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 24,
@@ -682,7 +712,8 @@
       "name": "Van merkgevoel naar een sterk merkfundament",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 25,
@@ -690,7 +721,8 @@
       "name": "Van product naar online merk: zo maak je je verhaal herkenbaar, relevant en onderscheidend in de concurrerende markt",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 26,
@@ -698,7 +730,8 @@
       "name": "Vandaag bouwen we niet aan merken, maar aan ons team",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 27,
@@ -706,7 +739,8 @@
       "name": "Verkoop jij als vavstgoedbedrijf nog onvoldoende woningen?",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 28,
@@ -714,7 +748,8 @@
       "name": "Video production by Red Rock Agency",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 29,
@@ -722,7 +757,8 @@
       "name": "We creeren merken voor anderen. Maar ons eigen merk? Dat was een ander verhaal",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 30,
@@ -730,7 +766,8 @@
       "name": "We praten niet alleen over jouw branche, we zitten er middenin",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 31,
@@ -738,7 +775,8 @@
       "name": "Wij zijn geen standaard marketing bureau",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     },
     {
       "id": 32,
@@ -746,7 +784,8 @@
       "name": "Zo ziet Selah haar week als social expert eruit.",
       "explanation": "",
       "created_at": "2026-11-02T09:39:56.612103+00:00",
-      "updated_at": "2026-11-24T14:15:11.457921+00:00"
+      "updated_at": "2026-11-24T14:15:11.457921+00:00",
+      "example_url": ""
     }
   ],
   "strategies": [
@@ -18136,13 +18175,13 @@
       "paid_ai_called": 0,
       "caught_up": 1,
       "trigger_source": "ui_simulate",
-      "attempt_count": 1,
+      "attempt_count": 2,
       "status": "completed",
       "claim_token": "",
       "claim_expires_at": "",
-      "detail": "Gemiste 1e-van-de-maand run ingehaald: algemeen trendrapport #50 voor november 2026 aangemaakt en bewaard (simulatie zonder betaalde AI-run).",
+      "detail": "Herstart/retry opgevangen: bestaand rapport #50 behouden (geen duplicaat).",
       "created_at": "2026-11-24T15:16:40.341122+01:00",
-      "updated_at": "2026-11-24T15:16:40.341122+01:00"
+      "updated_at": "2026-11-24T15:20:43.248638+01:00"
     }
   ],
   "monthly_trend_planner_settings": {
