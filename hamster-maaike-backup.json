@@ -1,7 +1,7 @@
 {
   "format": "maaike-dashboard-backup",
   "version": 1,
-  "exported_at": "2026-11-25T10:33:03.227399+00:00",
+  "exported_at": "2026-11-25T10:33:07.922489+00:00",
   "secrets_excluded": true,
   "secret_tables_omitted": [
     "canva_oauth_pending",
@@ -18138,13 +18138,13 @@
       "paid_ai_called": 0,
       "caught_up": 1,
       "trigger_source": "ui_simulate",
-      "attempt_count": 3,
+      "attempt_count": 4,
       "status": "completed",
       "claim_token": "",
       "claim_expires_at": "",
       "detail": "Herstart/retry opgevangen: bestaand rapport #50 behouden (geen duplicaat).",
       "created_at": "2026-11-24T15:16:40.341122+01:00",
-      "updated_at": "2026-11-25T11:33:02.870563+01:00"
+      "updated_at": "2026-11-25T11:33:07.725509+01:00"
     }
   ],
   "monthly_trend_planner_settings": {
