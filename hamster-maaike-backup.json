@@ -1,7 +1,7 @@
 {
   "format": "maaike-dashboard-backup",
   "version": 1,
-  "exported_at": "2026-11-25T08:13:11.671346+00:00",
+  "exported_at": "2026-11-25T08:35:03.274069+00:00",
   "secrets_excluded": true,
   "secret_tables_omitted": [
     "client_meta_secrets"
@@ -16,7 +16,7 @@
     "pillars": 7,
     "hooks_legend": 32,
     "strategies": 1,
-    "strategy_files": 0,
+    "strategy_files": 1,
     "targets": 0,
     "posts": 528,
     "hooks_editorial": 93,
@@ -27,7 +27,7 @@
     "activity_events": 926,
     "logs_rows": 352,
     "prompt_settings": 0,
-    "figma_files": 1,
+    "figma_files": 2,
     "figma_items": 6,
     "post_ai_analyses": 11,
     "comparison_preferences": 0,
@@ -37369,6 +37369,15 @@
       "last_synced_at": "2026-11-03T10:58:40.929194+00:00",
       "last_sync_note": "Real Figma MCP metadata import (November) — read-only",
       "updated_at": "2026-11-03T10:58:40.929194+00:00"
+    },
+    {
+      "client_id": 2,
+      "file_key": "NoAccessKeyZZZZZZZZZZZZ",
+      "file_name": "RRO - Social Beheer - Uitwerking creatives",
+      "source_url": "https://www.figma.com/design/NoAccessKeyZZZZZZZZZZZZ/nope",
+      "last_synced_at": null,
+      "last_sync_note": "",
+      "updated_at": "2026-11-25T08:35:03.087703+00:00"
     }
   ],
   "figma_planning_items": [
@@ -37742,5 +37751,18 @@
   "client_comparison_preferences": [],
   "client_crawl_accounts": [],
   "client_logs_weekly_preferences": [],
-  "client_strategy_files": []
+  "client_strategy_files": [
+    {
+      "client_id": 1,
+      "file_ref": "spdf_470b26b8601f2270fb5807b5",
+      "filename": "zonder-strategie.pdf",
+      "mime_type": "application/pdf",
+      "byte_size": 637,
+      "sha256": "bd05113dfe9c9b838e72fcab4b4d85d07f24a50351ac25070894f3dc3655d7e6",
+      "status": "staged",
+      "content_b64": "JVBERi0xLjQKMSAwIG9iajw8IC9UeXBlIC9DYXRhbG9nIC9QYWdlcyAyIDAgUiA+PmVuZG9iagoyIDAgb2JqPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj5lbmRvYmoKMyAwIG9iajw8IC9UeXBlIC9QYWdlIC9QYXJlbnQgMiAwIFIgL01lZGlhQm94IFswIDAgNjEyIDc5Ml0gL0NvbnRlbnRzIDQgMCBSIC9SZXNvdXJjZXMgPDwgL0ZvbnQgPDwgL0YxIDUgMCBSID4+ID4+ID4+ZW5kb2JqCjQgMCBvYmo8PCAvTGVuZ3RoIDEwNCA+PnN0cmVhbQpCVAovRjEgMTIgVGYKNTAgNzUwIFRkCjE0IFRMCihBZ2VuZGEgbm92ZW1iZXIpIFRqClQqIChLaWNrLW9mZiBtZWV0aW5nKSBUagpUKiAoRm90byBzaG9vdCBsb2NhdGllKSBUagpFVAplbmRzdHJlYW0KZW5kb2JqCjUgMCBvYmo8PCAvVHlwZSAvRm9udCAvU3VidHlwZSAvVHlwZTEgL0Jhc2VGb250IC9IZWx2ZXRpY2EgPj5lbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTYgMDAwMDAgbiAKMDAwMDAwMDExMSAwMDAwMCBuIAowMDAwMDAwMjM1IDAwMDAwIG4gCjAwMDAwMDAzODggMDAwMDAgbiAKdHJhaWxlcjw8IC9TaXplIDYgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjQ1NgolJUVPRg==",
+      "created_at": "2026-11-25T08:35:02.860720+00:00",
+      "updated_at": "2026-11-25T08:35:02.860720+00:00"
+    }
+  ]
 }
