@@ -1,7 +1,7 @@
 {
   "format": "maaike-dashboard-backup",
   "version": 1,
-  "exported_at": "2026-12-03T08:57:14.680655+00:00",
+  "exported_at": "2026-12-03T09:00:31.785482+00:00",
   "secrets_excluded": true,
   "secret_tables_omitted": [
     "canva_oauth_pending",
@@ -13,7 +13,7 @@
     "all_clients": true
   },
   "counts": {
-    "clients": 3,
+    "clients": 2,
     "formats": 32,
     "pillars": 7,
     "hooks_legend": 32,
@@ -29,7 +29,7 @@
     "activity_events": 3126,
     "logs_rows": 352,
     "prompt_settings": 0,
-    "figma_files": 2,
+    "figma_files": 1,
     "figma_items": 6,
     "post_ai_analyses": 11,
     "comparison_preferences": 0,
@@ -50,28 +50,6 @@
       "meta_connected_at": null,
       "meta_token_expires_at": null,
       "meta_last_checked_at": null,
-      "last_fetch_status": null,
-      "last_fetch_detail": null,
-      "last_fetch_at": null,
-      "last_fetch_from": null,
-      "last_fetch_until": null,
-      "last_fetch_instagram": null,
-      "last_fetch_facebook": null
-    },
-    {
-      "id": 2,
-      "name": "BBQube",
-      "created_at": "2026-11-23T14:37:18.216199+00:00",
-      "updated_at": "2026-12-03T08:57:14.383226+00:00",
-      "meta_status": "not_connected",
-      "meta_status_detail": "Meta connection disconnected on purpose. Saved posts, strategy, legends and reports were kept. Last linked: Land 's-Heeren (@sierlijkedames).",
-      "meta_page_id": null,
-      "meta_page_name": "Land 's-Heeren",
-      "meta_ig_user_id": null,
-      "meta_ig_username": "sierlijkedames",
-      "meta_connected_at": null,
-      "meta_token_expires_at": null,
-      "meta_last_checked_at": "2026-12-03T08:57:14.383226+00:00",
       "last_fetch_status": null,
       "last_fetch_detail": null,
       "last_fetch_at": null,
@@ -63931,15 +63909,6 @@
       "last_synced_at": "2026-11-03T10:58:40.929194+00:00",
       "last_sync_note": "Real Figma MCP metadata import (November) — read-only",
       "updated_at": "2026-11-03T10:58:40.929194+00:00"
-    },
-    {
-      "client_id": 2,
-      "file_key": "NoAccessKeyZZZZZZZZZZZZ",
-      "file_name": "RRO - Social Beheer - Uitwerking creatives",
-      "source_url": "https://www.figma.com/design/NoAccessKeyZZZZZZZZZZZZ/nope",
-      "last_synced_at": null,
-      "last_sync_note": "",
-      "updated_at": "2026-11-25T08:54:41.711228+00:00"
     }
   ],
   "figma_planning_items": [
