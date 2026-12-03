@@ -1,7 +1,7 @@
 {
   "format": "maaike-dashboard-backup",
   "version": 1,
-  "exported_at": "2026-12-03T09:00:31.785482+00:00",
+  "exported_at": "2026-12-03T09:00:41.186631+00:00",
   "secrets_excluded": true,
   "secret_tables_omitted": [
     "canva_oauth_pending",
@@ -13,7 +13,7 @@
     "all_clients": true
   },
   "counts": {
-    "clients": 2,
+    "clients": 3,
     "formats": 32,
     "pillars": 7,
     "hooks_legend": 32,
@@ -63,6 +63,28 @@
       "name": "ZolderIdee",
       "created_at": "2026-12-02T09:52:34.013948+00:00",
       "updated_at": "2026-12-03T08:52:32.078443+00:00",
+      "meta_status": "not_connected",
+      "meta_status_detail": null,
+      "meta_page_id": null,
+      "meta_page_name": null,
+      "meta_ig_user_id": null,
+      "meta_ig_username": null,
+      "meta_connected_at": null,
+      "meta_token_expires_at": null,
+      "meta_last_checked_at": null,
+      "last_fetch_status": null,
+      "last_fetch_detail": null,
+      "last_fetch_at": null,
+      "last_fetch_from": null,
+      "last_fetch_until": null,
+      "last_fetch_instagram": null,
+      "last_fetch_facebook": null
+    },
+    {
+      "id": 4,
+      "name": "BBQube",
+      "created_at": "2026-12-03T09:00:40.881267+00:00",
+      "updated_at": "2026-12-03T09:00:40.881267+00:00",
       "meta_status": "not_connected",
       "meta_status_detail": null,
       "meta_page_id": null,
